@@ -38,13 +38,16 @@ jobs:
       - name: Pruebas
         run: npx vitest run --project shared --project game
 
+      - id: pages
+        uses: actions/configure-pages@v5
+
       - name: Compilar
         run: npm run build:game
         env:
           # Ruta del sitio: https://<usuario>.github.io/<repositorio>/
           VITE_BASE: /${{ github.event.repository.name }}/
-
-      - uses: actions/configure-pages@v5
+          # URL absoluta para la vista previa al compartir (og:image, twitter:image)
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
 
       - uses: actions/upload-pages-artifact@v3
         with:

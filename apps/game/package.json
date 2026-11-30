@@ -8,6 +8,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "validate-data": "tsx scripts/validate-data.ts",
+    "make-share-images": "tsx scripts/make-share-images.ts",
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {

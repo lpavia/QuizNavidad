@@ -1,9 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0F1B2D"/>
-  <path d="M32 8 L46 30 H38 L50 48 H14 L26 30 H18 Z" fill="#1B7F4B"/>
-  <rect x="28" y="48" width="8" height="8" rx="2" fill="#8B5A2B"/>
-  <circle cx="32" cy="9" r="4" fill="#F4C152"/>
-  <circle cx="26" cy="38" r="2.5" fill="#D7263D"/>
-  <circle cx="38" cy="26" r="2.5" fill="#F4C152"/>
-  <circle cx="36" cy="42" r="2.5" fill="#F8F9FB"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    
+  <linearGradient id="pine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0.5" stop-color="#2FA86A"/>
+    <stop offset="0.5" stop-color="#1B7F4B"/>
+  </linearGradient>
+    <radialGradient id="glow-red" cx="0.12" cy="0" r="0.8">
+      <stop offset="0" stop-color="#D7263D" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#D7263D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-pine" cx="1" cy="1" r="0.85">
+      <stop offset="0" stop-color="#1B7F4B" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#1B7F4B" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="shape"><rect width="512" height="512" rx="112"/></clipPath>
+  </defs>
+  <g clip-path="url(#shape)">
+    <rect width="512" height="512" fill="#0F1B2D"/>
+    <rect width="512" height="512" fill="url(#glow-red)"/>
+    <rect width="512" height="512" fill="url(#glow-pine)"/>
+    <g transform="translate(98 200) scale(0.8)">
+    <ellipse cx="0" cy="0" rx="22" ry="16" transform="rotate(-20)" fill="#F4C152"/>
+    <ellipse cx="64" cy="-16" rx="22" ry="16" transform="rotate(-20 64 -16)" fill="#F4C152"/>
+    <rect x="13" y="-92" width="9" height="88" rx="3" fill="#F4C152"/>
+    <rect x="77" y="-108" width="9" height="88" rx="3" fill="#F4C152"/>
+    <path d="M13 -92 L86 -108 L86 -84 L13 -68 Z" fill="#F4C152"/></g>
+    <circle cx="380" cy="132" r="7" fill="#F8F9FB" opacity="0.9"/>
+    <circle cx="412" cy="188" r="4.5" fill="#F8F9FB" opacity="0.7"/>
+    <circle cx="356" cy="86" r="4" fill="#F8F9FB" opacity="0.6"/>
+    
+  <rect x="232" y="390" width="48" height="41" rx="7" fill="#8B5A2B"/>
+  <path d="M256 250 L384 392 H128 Z" fill="url(#pine)" stroke="url(#pine)" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M256 190 L356 312 H156 Z" fill="url(#pine)" stroke="url(#pine)" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M256 140 L326 228 H186 Z" fill="url(#pine)" stroke="url(#pine)" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M168 356 Q256 392 344 340" fill="none" stroke="#F8F9FB" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+  <path d="M196 284 Q256 312 318 270" fill="none" stroke="#F8F9FB" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="190" cy="378" r="13" fill="#F4C152"/>
+  <circle cx="262" cy="377" r="13" fill="#D7263D"/>
+  <circle cx="330" cy="370" r="12" fill="#F8F9FB"/>
+  <circle cx="214" cy="300" r="12" fill="#D7263D"/>
+  <circle cx="298" cy="294" r="12" fill="#F4C152"/>
+  <circle cx="236" cy="212" r="10" fill="#F8F9FB"/>
+  <circle cx="280" cy="200" r="10" fill="#D7263D"/>
+  <polygon points="256.0,62.0 267.8,91.8 299.7,93.8 275.0,114.2 283.0,145.2 256.0,128.0 229.0,145.2 237.0,114.2 212.3,93.8 244.2,91.8" fill="#F4C152" stroke="#F4C152" stroke-width="8" stroke-linejoin="round"/>
+
+  </g>
 </svg>
