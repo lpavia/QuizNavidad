@@ -192,6 +192,7 @@ function snowDots(): string {
     const y = 90 + rng() * (H - 90);
     const r = 1.5 + rng() * 2.8;
     const o = 0.15 + rng() * 0.45;
+    if (x > 220 && x < 980 && y > 250) continue; // deja limpia la zona del texto
     out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="${C.snow}" opacity="${o.toFixed(2)}"/>`;
   }
   return out;
@@ -240,9 +241,9 @@ function ogSvg(fontCss = ""): string {
   ${garland()}
 
   <g transform="translate(110 470) rotate(-12) scale(1.25)" opacity="0.9">${beamedNote(C.gold)}</g>
-  <g transform="translate(250 340) rotate(10) scale(0.8)" opacity="0.55">${singleNote(C.snow)}</g>
+  <g transform="translate(262 236) rotate(10) scale(0.8)" opacity="0.55">${singleNote(C.snow)}</g>
   <g transform="translate(1040 480) rotate(12) scale(1.15)" opacity="0.85">${singleNote(C.snow)}</g>
-  <g transform="translate(930 330) rotate(-8) scale(0.75)" opacity="0.6">${beamedNote(C.gold)}</g>
+  <g transform="translate(930 226) rotate(-8) scale(0.7)" opacity="0.6">${beamedNote(C.gold)}</g>
 
   <ellipse cx="600" cy="160" rx="160" ry="110" fill="url(#glow-gold)"/>
   <g transform="translate(492 56) scale(0.42)">${TREE}</g>
