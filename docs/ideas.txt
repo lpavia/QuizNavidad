@@ -1,0 +1,49 @@
+La idea general es crear una aplicación tipo cuestionario o quiz, a partir de una base de datos de preguntas y respuestas que se puede editar
+en cualquier momento para corregir respuestas, marcar la respuesta correcta, añadir preguntas o quitar preguntas.
+
+La idea es generar un cuestionario a partir de letras de canciones, las canciones estarán en una lista compartida de Apple Music en este link
+
+https://music.apple.com/co/playlist/navidad/pl.u-e98lGaDHPa2bP1
+
+
+
+Primera Parte
+La aplicacion debe tener dos partes, una parte de administración de preguntas y respuestas, en la que el administrador puede editar la base de datos
+de preguntas, editar sus respectivas respuestas, adicionar preguntas eliminar preguntas. También puede generarse un nuevo conjunto de preguntas random.
+Cada pregunta debe tener un flag de encendido y apagado que significa que puede ser publicada, si el flag está apagado, la pregunta no aparece en la app
+del juego. Una parte importante es la generación de preguntas y respuestas es la generación automática, esta parte de la aplicación debe obetner las letras
+de las canciones de las lista, generar la base de datos de preguntas y respuestas, cada vez que el administrador lo requiera, pueden ser 5 preguntas por 
+canción o el número que elija el administrador. Preferiblemente debe escoger preguntas relacionadas a lugares, nombres de personas, objetos, pero si alguna
+de estas opciones no es posible, también se puede generar preguntas para completar una parte de la letra. Cada pregunta debe tener 3 o 4 opciones como
+respuesta múltiple, las respuestas de cada pregunta debe tener una relación entre sí para hacer un poco más compleja la elección del jugador, es decir, si 
+por ejemplo una pregunta es:
+
+Cuál es la fruta navideña preferida?
+
+Y la respuesta es Fresa. entonces, las otras respuestas posibles deben ser frutas, no respuetas aleatorias donde sea evidente que por descarte
+la respuesta correcta es fresa.
+
+Esta parte de administración de preguntas solo estará disponible de forma interna, pero debe ser una app web sencilla, sin muchos detalles, solo se
+gestionarán aquí la base de datos de preguntas.
+
+Es importante que esta aplicación de administración pueda exportar en un archivo JSON la base de datos de preguntas y respuestas con todas sus caracter[isticas,
+de esta forma se puede subir este archivo a la 2a parte de la aplicación que es el juego.
+
+Cada pregunta debe tener también una propiedad que es el nombre y autor de la canción de donde se extrajo, así como también la parte del texto de donde se generó 
+y que contiene la respuesta.
+
+Esta parte es para uso interno, nunca será expuesta al usuario final.
+
+Segunda Parte
+Esta es la parte del juego, esta parte debe ser divertida, con colores y temas navideños, adaptable para jugar en desktop y dispositivo movil pero especialmente
+en móviles. Esta parte va a ser publicada en internet en Github pages, entonces puedes solo debe tener uso del lado del cliente web sin enviar requests 
+al servidor, no agregar caracteristicas que Github pages no soporta. El archivo JSON de preguntas y respuestas generado por la primera parte será cargado manualmente 
+en la ruta de la aplicación Yeste debe ser leido para construir el juego. El juego debe seleccionar 5 preguntas aleatorias del archivo y esa será la base para
+la partida. El resultado debe ser mostrado al final con el numero de respuestas correctas que se obtuvo de la partida sin mostrar nunca cuál es la
+respuesta de cada pregunta.
+Agrega animaciones divertidas para mostrar las preguntas, usa fuentes y colores modernos usando tema navideño, haz uso de emojis sin exagerar o recargar la interfaz,
+navegacion por las 5 preguntas, mostrar resultado, y ya está. Cada partida tiene derecho a un hint, si se hace uso del hint en una pregunta, debe mostrar
+el nombre de la canción y el autor de donde proviene esa pregunta. Solo un hint por partida. No recuerdo la palabra en español para hint, puede ser "ayuda" o lo
+que consideres. 
+
+Las 2 aplicaciones deben ser escritas en TypeScript 

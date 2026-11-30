@@ -1,0 +1,3537 @@
+{
+  "format": "quiz-navidad",
+  "kind": "game",
+  "version": 1,
+  "exportedAt": "2026-11-30T00:31:54.205Z",
+  "salt": "3198a97281c739c018c9fb19e73b16b4",
+  "questions": [
+    {
+      "id": "7171654d-fdb8-4037-9665-21349b956bef",
+      "type": "persona",
+      "text": "¿A la casa de quién fue invitado el cantante en Navidad para un tremendo festín?",
+      "options": [
+        {
+          "id": "BVfmuXuQ",
+          "text": "Chabín"
+        },
+        {
+          "id": "AiLf3in0",
+          "text": "Tavín"
+        },
+        {
+          "id": "37pkbALX",
+          "text": "Tomasín"
+        },
+        {
+          "id": "n7U0Npjp",
+          "text": "Joaquín"
+        }
+      ],
+      "answerHash": "6c3f92568496368d8644a0ec64be38648b7efeac007565647584fed300a15ce1",
+      "song": {
+        "title": "No Hay Cama Pa' Tanta Gente",
+        "artist": "El Gran Combo de Puerto Rico"
+      }
+    },
+    {
+      "id": "0b54a559-71a4-4607-a1f7-3df8c32904a7",
+      "type": "persona",
+      "text": "Cuando Ralf Mercado intentó apagar la luz, ¿quién gritó «No hay cama pa' tanta gente»?",
+      "options": [
+        {
+          "id": "DLNOEMiy",
+          "text": "Myrta Silva"
+        },
+        {
+          "id": "5S8d3Vxt",
+          "text": "Olga Guillot"
+        },
+        {
+          "id": "xIxLrRoM",
+          "text": "Celia Cruz"
+        },
+        {
+          "id": "YRsfcNMf",
+          "text": "La Lupe"
+        }
+      ],
+      "answerHash": "dcffdb4cd30f2882a776e281a807d50fcfebd07e389553f72bf381ba83e59035",
+      "song": {
+        "title": "No Hay Cama Pa' Tanta Gente",
+        "artist": "El Gran Combo de Puerto Rico"
+      }
+    },
+    {
+      "id": "e4108193-749a-4e30-8298-4b7b5c2c376a",
+      "type": "objeto",
+      "text": "¿De qué se llenan las manos los invitados antes de limpiarse con la cortina?",
+      "options": [
+        {
+          "id": "23XYpDm5",
+          "text": "arroz con gandules"
+        },
+        {
+          "id": "8YIsJOz8",
+          "text": "morcilla"
+        },
+        {
+          "id": "tToAsuxT",
+          "text": "pasteles"
+        },
+        {
+          "id": "u99OdbK7",
+          "text": "lechón"
+        }
+      ],
+      "answerHash": "c3f1ce6215a1b9c607802154bfe80a6d89e501124cfcea38a26942daa4080291",
+      "song": {
+        "title": "No Hay Cama Pa' Tanta Gente",
+        "artist": "El Gran Combo de Puerto Rico"
+      }
+    },
+    {
+      "id": "d42d7728-e53d-4739-bff3-753ea80b6700",
+      "type": "objeto",
+      "text": "Después de jartarse, beber y enfermarse, ¿qué le piden los invitados a la señora?",
+      "options": [
+        {
+          "id": "9qtdm5hW",
+          "text": "aspirina"
+        },
+        {
+          "id": "9ndKbFyC",
+          "text": "acetaminofén"
+        },
+        {
+          "id": "WPrlOMYP",
+          "text": "bicarbonato"
+        },
+        {
+          "id": "OdHsAcBx",
+          "text": "sal de frutas"
+        }
+      ],
+      "answerHash": "cc7ec1f2204beffcd523f3c7838765c8d3be247b64aff308376e6c1f9e5763da",
+      "song": {
+        "title": "No Hay Cama Pa' Tanta Gente",
+        "artist": "El Gran Combo de Puerto Rico"
+      }
+    },
+    {
+      "id": "ebf16f34-ee66-4c30-9772-449056106c0f",
+      "type": "persona",
+      "text": "¿Quién empezaba a pestañear en una esquina de la fiesta?",
+      "options": [
+        {
+          "id": "jMvdDOtz",
+          "text": "Eddie Palmieri"
+        },
+        {
+          "id": "3KIZfYJl",
+          "text": "Tito Rodríguez"
+        },
+        {
+          "id": "8lJkPY1C",
+          "text": "Ray Barretto"
+        },
+        {
+          "id": "ZZzhbUqU",
+          "text": "Tito Puente"
+        }
+      ],
+      "answerHash": "9ee3b5088df7f1c227c416d0c176f3fe1483f47c4dd5aa6240d2aa94cfb94e2f",
+      "song": {
+        "title": "No Hay Cama Pa' Tanta Gente",
+        "artist": "El Gran Combo de Puerto Rico"
+      }
+    },
+    {
+      "id": "3bd74995-762b-44c6-9f66-6d6a3497ade2",
+      "type": "persona",
+      "text": "Según la canción, ¿quién nos va a alegrar cantando en las fiestas de Navidad?",
+      "options": [
+        {
+          "id": "8nfY4OJP",
+          "text": "el cuatrista"
+        },
+        {
+          "id": "pZruqg5p",
+          "text": "el trovador"
+        },
+        {
+          "id": "uDnpDvon",
+          "text": "el jíbarito"
+        },
+        {
+          "id": "suyoEoCD",
+          "text": "el parrandero"
+        }
+      ],
+      "answerHash": "ec791ca21a6288bb947b07cee4f8160a20d2f0ef14fc3f08b922076dab053630",
+      "song": {
+        "title": "Aires de Navidad (feat. Héctor Lavoe) [Remastered 2025]",
+        "artist": "Willie Colón"
+      }
+    },
+    {
+      "id": "c37779b1-1f29-42f7-ad56-b694a82ec774",
+      "type": "persona",
+      "text": "¿De quién es la orquesta que le desea feliz año?",
+      "options": [
+        {
+          "id": "zxfkNKZe",
+          "text": "Ray Barretto"
+        },
+        {
+          "id": "aIqDQwDP",
+          "text": "Willie Colón"
+        },
+        {
+          "id": "DANZO35D",
+          "text": "Johnny Pacheco"
+        },
+        {
+          "id": "y51YzcUd",
+          "text": "Bobby Valentín"
+        }
+      ],
+      "answerHash": "44a61862fa358141fefc58a449f91611d118642a12e70269325e379f34233275",
+      "song": {
+        "title": "Aires de Navidad (feat. Héctor Lavoe) [Remastered 2025]",
+        "artist": "Willie Colón"
+      }
+    },
+    {
+      "id": "710fa41b-59a8-496a-9e35-356b75a7a0c5",
+      "type": "completar",
+      "text": "Completa la letra: «Un ___ nació y fue en el mes de diciembre»",
+      "options": [
+        {
+          "id": "HCca9EJP",
+          "text": "8"
+        },
+        {
+          "id": "slaSwXRj",
+          "text": "31"
+        },
+        {
+          "id": "GezDWt6c",
+          "text": "24"
+        },
+        {
+          "id": "om8J4uHd",
+          "text": "25"
+        }
+      ],
+      "answerHash": "d2ac0075b1701bd5c9fdb073fe5104f27a8acfaca0d4752c87cf759d6d18cc87",
+      "song": {
+        "title": "Aires de Navidad (feat. Héctor Lavoe) [Remastered 2025]",
+        "artist": "Willie Colón"
+      }
+    },
+    {
+      "id": "c3a5620e-a647-406e-babc-7a04ce1ef4db",
+      "type": "objeto",
+      "text": "¿Qué dice el cantante que trae a su santo hogar?",
+      "options": [
+        {
+          "id": "eztEAFru",
+          "text": "armonía"
+        },
+        {
+          "id": "R4dChNFo",
+          "text": "pan dulce"
+        },
+        {
+          "id": "2aCfxGSi",
+          "text": "esperanza"
+        },
+        {
+          "id": "WMg5q6xk",
+          "text": "un regalo"
+        }
+      ],
+      "answerHash": "0e2b2aa792c3011f646edf3646b7de2a96a47ceccd12e89c29860224039c1173",
+      "song": {
+        "title": "Aires de Navidad (feat. Héctor Lavoe) [Remastered 2025]",
+        "artist": "Willie Colón"
+      }
+    },
+    {
+      "id": "fb334893-07f0-4549-b2e9-ceaf5cce77c4",
+      "type": "completar",
+      "text": "Completa la letra: «El jíbarito cantando aires de ___»",
+      "options": [
+        {
+          "id": "3jL6p08Z",
+          "text": "esperanza"
+        },
+        {
+          "id": "EaoKwpua",
+          "text": "bonanza"
+        },
+        {
+          "id": "bYMdlBsD",
+          "text": "felicidad"
+        },
+        {
+          "id": "CEIElhMl",
+          "text": "parranda"
+        }
+      ],
+      "answerHash": "0dfbd3ab69135525862121bbb65b185fd3250afe12ff5ee5c3214418df9cb470",
+      "song": {
+        "title": "Aires de Navidad (feat. Héctor Lavoe) [Remastered 2025]",
+        "artist": "Willie Colón"
+      }
+    },
+    {
+      "id": "ffeec382-2586-4e98-9a18-a53aeeeb2439",
+      "type": "lugar",
+      "text": "¿Dónde se quedó aquel con quien se compara al que pasa lejos el Año Nuevo?",
+      "options": [
+        {
+          "id": "Np0jcmuo",
+          "text": "sobre los cerros"
+        },
+        {
+          "id": "F2rPUGyd",
+          "text": "en la montaña"
+        },
+        {
+          "id": "qM6sdbrx",
+          "text": "a orillas del río"
+        },
+        {
+          "id": "5cdsTogL",
+          "text": "en la sabana"
+        }
+      ],
+      "answerHash": "4380bfd363ac13e63517a1ba0b1abdc6f82c23ae640b5776ae02152890c92735",
+      "song": {
+        "title": "Mensaje de Navídad",
+        "artist": "Diomedes Díaz, Colacho Mendoza"
+      }
+    },
+    {
+      "id": "9f2deb2c-5130-4c26-beaa-bd9a71af7f02",
+      "type": "objeto",
+      "text": "¿Qué verá en el firmamento quien tenga un corazón sincero?",
+      "options": [
+        {
+          "id": "QiLneoTU",
+          "text": "el arcoíris"
+        },
+        {
+          "id": "knTGjESD",
+          "text": "las estrellas"
+        },
+        {
+          "id": "7XvH7maI",
+          "text": "la luna llena"
+        },
+        {
+          "id": "QhlGSHly",
+          "text": "un cometa"
+        }
+      ],
+      "answerHash": "8164fc27550aad947763f72f9161d0f7197e692b24215b5eb0df4a83c387ecc2",
+      "song": {
+        "title": "Mensaje de Navídad",
+        "artist": "Diomedes Díaz, Colacho Mendoza"
+      }
+    },
+    {
+      "id": "9b127da7-6df8-42e6-b9d8-e804d26829a0",
+      "type": "completar",
+      "text": "Completa la letra: «Olvidando el dinero ___ que se gana compartiendo con nobleza»",
+      "options": [
+        {
+          "id": "cHZcT1SB",
+          "text": "eterno"
+        },
+        {
+          "id": "RJLr0ewu",
+          "text": "sagrado"
+        },
+        {
+          "id": "evzZr6A4",
+          "text": "celestial"
+        },
+        {
+          "id": "JjAIenyu",
+          "text": "divino"
+        }
+      ],
+      "answerHash": "bd24d58ca58c083badc763416f22fa989bbad191ffe173bb956c32e2ab3a55a2",
+      "song": {
+        "title": "Mensaje de Navídad",
+        "artist": "Diomedes Díaz, Colacho Mendoza"
+      }
+    },
+    {
+      "id": "ac0ab36e-a230-4e9c-8f14-79fad26e32de",
+      "type": "objeto",
+      "text": "Preocupada por el lujo y la apariencia, ¿qué usa la gente «y nada más»?",
+      "options": [
+        {
+          "id": "gusAEvwA",
+          "text": "oro"
+        },
+        {
+          "id": "sK8EeFyy",
+          "text": "plata"
+        },
+        {
+          "id": "BWeBpDQl",
+          "text": "diamantes"
+        },
+        {
+          "id": "Zr8APMq4",
+          "text": "perlas"
+        }
+      ],
+      "answerHash": "80f12c3b4a9fd48072d64bc7f420f1a9012d626330dfba2baf962c861e1d6d7f",
+      "song": {
+        "title": "Mensaje de Navídad",
+        "artist": "Diomedes Díaz, Colacho Mendoza"
+      }
+    },
+    {
+      "id": "7eaa5979-b4a9-4933-b8c0-9b4ca592a39a",
+      "type": "completar",
+      "text": "Completa la letra: «Y el que llora y sufre las penas / que se olvide del ___»",
+      "options": [
+        {
+          "id": "6Mi5ObMF",
+          "text": "Año Viejo"
+        },
+        {
+          "id": "Wuizpme9",
+          "text": "invierno"
+        },
+        {
+          "id": "SGFXeLcy",
+          "text": "pasado ingrato"
+        },
+        {
+          "id": "Xr6zcZzo",
+          "text": "mes de enero"
+        }
+      ],
+      "answerHash": "ae65e43cf64e63a513e04fcb08358e698fdd5e8ab89418e5d06b61d133e87c4a",
+      "song": {
+        "title": "Mensaje de Navídad",
+        "artist": "Diomedes Díaz, Colacho Mendoza"
+      }
+    },
+    {
+      "id": "996e0f91-66e9-4803-9543-94931978e348",
+      "type": "persona",
+      "text": "Con las brisas decembrinas, ¿de quién se acuerda el cantante?",
+      "options": [
+        {
+          "id": "goHK2qlu",
+          "text": "mi abuela"
+        },
+        {
+          "id": "X1ByVChG",
+          "text": "mi madrina"
+        },
+        {
+          "id": "IhmckwDm",
+          "text": "mi tía"
+        },
+        {
+          "id": "yxWJ9kCV",
+          "text": "mi padrino"
+        }
+      ],
+      "answerHash": "0a12bdd9ff082c6f79ca39e1f9d1dce5127132658a6cb1713e27caa5d80f478e",
+      "song": {
+        "title": "Navidad",
+        "artist": "Binomio de Oro"
+      }
+    },
+    {
+      "id": "40fd4a73-c295-48bc-b13b-2755f4838e39",
+      "type": "objeto",
+      "text": "¿Qué juguete recibió el cantante de aguinaldo?",
+      "options": [
+        {
+          "id": "VSKbq0vN",
+          "text": "un carrito de lata"
+        },
+        {
+          "id": "fqrfcLhN",
+          "text": "una pelota de trapo"
+        },
+        {
+          "id": "cHDekofK",
+          "text": "un trompo de madera"
+        },
+        {
+          "id": "PZg0X1WK",
+          "text": "un caballito de palo"
+        }
+      ],
+      "answerHash": "8d96a0e1ec2af6d33e216ef6a7dfc6b6b70c88d7256167d9ce264be34fa51853",
+      "song": {
+        "title": "Navidad",
+        "artist": "Binomio de Oro"
+      }
+    },
+    {
+      "id": "8b850f16-e504-4b0a-ad12-844060965371",
+      "type": "persona",
+      "text": "¿Quién, por ser hijo de un campesino, nunca pudo tener los juguetes de otros niños?",
+      "options": [
+        {
+          "id": "CwENlnXe",
+          "text": "Rafael"
+        },
+        {
+          "id": "eoXM0FSb",
+          "text": "Manuel"
+        },
+        {
+          "id": "7CgRxeoE",
+          "text": "Gabriel"
+        },
+        {
+          "id": "wGOTNRad",
+          "text": "Miguel"
+        }
+      ],
+      "answerHash": "7e56f6e597e394d6e28ae005c480d083d3cb4412072d13ab7da8a03a0f664bd6",
+      "song": {
+        "title": "Navidad",
+        "artist": "Binomio de Oro"
+      }
+    },
+    {
+      "id": "e79c62d7-631c-4bfb-b455-6b6fca81279f",
+      "type": "persona",
+      "text": "¿En la casa de quién se comieron un lechón?",
+      "options": [
+        {
+          "id": "A2xMkFZO",
+          "text": "Virgilio"
+        },
+        {
+          "id": "cWqgfmQC",
+          "text": "Rufino"
+        },
+        {
+          "id": "LICgDyTf",
+          "text": "Faustino"
+        },
+        {
+          "id": "ZcoH5HaC",
+          "text": "Marcelino"
+        }
+      ],
+      "answerHash": "2271e640b01db236a9d9c428edecbc973dcbf1337109cd67546480b6520c7daf",
+      "song": {
+        "title": "Navidad",
+        "artist": "Binomio de Oro"
+      }
+    },
+    {
+      "id": "14fe265d-1d71-4c35-accc-e191a85507a6",
+      "type": "objeto",
+      "text": "En la casa de Virgilio no hubo ni para un…",
+      "options": [
+        {
+          "id": "udtx9bbp",
+          "text": "plato de natilla"
+        },
+        {
+          "id": "M9M5Elrq",
+          "text": "tamal"
+        },
+        {
+          "id": "G4AcitTE",
+          "text": "buñuelo"
+        },
+        {
+          "id": "wafQxS8u",
+          "text": "chicharrón"
+        }
+      ],
+      "answerHash": "1083c3f78ded5424cb8f58a41a43db7e9ed685fcac6fd2093a387a44aeeedd06",
+      "song": {
+        "title": "Navidad",
+        "artist": "Binomio de Oro"
+      }
+    },
+    {
+      "id": "b6a4bcbb-f365-4a51-b148-0a52d20ec5f3",
+      "type": "lugar",
+      "text": "¿En qué ciudad se escuchan miles de voces negras en la Navidad?",
+      "options": [
+        {
+          "id": "IId7pS60",
+          "text": "Barranquilla"
+        },
+        {
+          "id": "caSt7CBH",
+          "text": "Santa Marta"
+        },
+        {
+          "id": "zHujHGJI",
+          "text": "Cartagena"
+        },
+        {
+          "id": "3mAAUa16",
+          "text": "Buenaventura"
+        }
+      ],
+      "answerHash": "4f1168fbd9b3b887f3d1898c41e26e1cc44fb1f2117559fab3f5c1b1825923a4",
+      "song": {
+        "title": "Amerindio",
+        "artist": "Joe Arroyo, La Verdad"
+      }
+    },
+    {
+      "id": "4fe69c25-4253-4768-a28a-cd5d4fb3ea1e",
+      "type": "lugar",
+      "text": "¿Dónde suenan los tambores que dicen «Navidad pa' usted»?",
+      "options": [
+        {
+          "id": "2f0pIpay",
+          "text": "Pacandé"
+        },
+        {
+          "id": "r4Xh5KOj",
+          "text": "La Popa"
+        },
+        {
+          "id": "bk66A5z3",
+          "text": "Monserrate"
+        },
+        {
+          "id": "qJAvRCIn",
+          "text": "Tatamá"
+        }
+      ],
+      "answerHash": "5ce50dda003c04c23f97ddf4a5ad16d8f7bff823d97dad4d99ce228f90489738",
+      "song": {
+        "title": "Amerindio",
+        "artist": "Joe Arroyo, La Verdad"
+      }
+    },
+    {
+      "id": "a8da2fe5-2843-4e9d-9e88-e992bad8184f",
+      "type": "lugar",
+      "text": "¿En qué volcán se oye la Navidad en la Nochebuena?",
+      "options": [
+        {
+          "id": "Jg5YaSQp",
+          "text": "Cumbal"
+        },
+        {
+          "id": "Ucy7P5MU",
+          "text": "Nevado del Ruiz"
+        },
+        {
+          "id": "LUPqxKl3",
+          "text": "Galeras"
+        },
+        {
+          "id": "jpAbG5uP",
+          "text": "Puracé"
+        }
+      ],
+      "answerHash": "5f3920398846a2926c65955b4630e5c02c808865491ee0df495c05a568166f1f",
+      "song": {
+        "title": "Amerindio",
+        "artist": "Joe Arroyo, La Verdad"
+      }
+    },
+    {
+      "id": "5443a1c2-1fb5-4278-8f49-3aacfaa1dadf",
+      "type": "objeto",
+      "text": "Cuando venga Navidad, ¿qué encontrará en la sierra?",
+      "options": [
+        {
+          "id": "JlhWrP7X",
+          "text": "neblina"
+        },
+        {
+          "id": "sqEeeBaF",
+          "text": "flores"
+        },
+        {
+          "id": "GW8gxLR3",
+          "text": "nieve"
+        },
+        {
+          "id": "TJWxiyfl",
+          "text": "lluvia"
+        }
+      ],
+      "answerHash": "30ecf31d0d8d25e6aefa85c50ad43c074023fac98a73e3e359fa6800c0b14681",
+      "song": {
+        "title": "Amerindio",
+        "artist": "Joe Arroyo, La Verdad"
+      }
+    },
+    {
+      "id": "3552876b-9b78-40a6-b208-45d83be4986f",
+      "type": "persona",
+      "text": "Cuando venga Navidad, ¿para quién habrá regalos?",
+      "options": [
+        {
+          "id": "Ef1aGlop",
+          "text": "mi negra"
+        },
+        {
+          "id": "DHl95eyb",
+          "text": "mi mamá"
+        },
+        {
+          "id": "2Mrk61tL",
+          "text": "mi abuela"
+        },
+        {
+          "id": "Qq7zeHE3",
+          "text": "mi morena"
+        }
+      ],
+      "answerHash": "dd451254659b2e8c360b6a506756570a3f6e5df3501c6b1c871bf248c7276f28",
+      "song": {
+        "title": "Amerindio",
+        "artist": "Joe Arroyo, La Verdad"
+      }
+    },
+    {
+      "id": "924cdec9-c8fb-465a-b273-9a5d9d7c8924",
+      "type": "persona",
+      "text": "¿A quién le piden que reme ligero porque va llegando ya?",
+      "options": [
+        {
+          "id": "KlHrD9xk",
+          "text": "Pablo"
+        },
+        {
+          "id": "CFhhM9nl",
+          "text": "Juan"
+        },
+        {
+          "id": "HNK5AlCu",
+          "text": "Pedro"
+        },
+        {
+          "id": "RImFvwH4",
+          "text": "José"
+        }
+      ],
+      "answerHash": "bcc4a26705122c8d7f8362d7e62e43b8d481cdb5b78e477215d0660d7e9935a5",
+      "song": {
+        "title": "Las Cuatro Fiestas",
+        "artist": "Adolfo Echeverria, Nury Borras"
+      }
+    },
+    {
+      "id": "8b26d818-8312-4e8e-b877-bbe41de90000",
+      "type": "objeto",
+      "text": "Además de arbustos, ¿qué se ve por la ribera?",
+      "options": [
+        {
+          "id": "PTfHoziK",
+          "text": "bananeros"
+        },
+        {
+          "id": "NdOUQUJB",
+          "text": "cocoteros"
+        },
+        {
+          "id": "TbfLyfkD",
+          "text": "ceibas"
+        },
+        {
+          "id": "8wHNzhQF",
+          "text": "manglares"
+        }
+      ],
+      "answerHash": "1e76d60ee58bd8f20db74f87077bd8e13d5d8374141a5cf23244c26b9fac05e9",
+      "song": {
+        "title": "Las Cuatro Fiestas",
+        "artist": "Adolfo Echeverria, Nury Borras"
+      }
+    },
+    {
+      "id": "01948854-c607-46c0-955a-e33a5f1c764c",
+      "type": "otro",
+      "text": "¿En qué fecha es la linda fiesta que se celebra al sonar del teiki traki?",
+      "options": [
+        {
+          "id": "7T5iCEwE",
+          "text": "siete de diciembre"
+        },
+        {
+          "id": "xo9CRg5t",
+          "text": "ocho de diciembre"
+        },
+        {
+          "id": "AvCxqvCr",
+          "text": "seis de enero"
+        },
+        {
+          "id": "QoK86Ral",
+          "text": "veinticuatro de diciembre"
+        }
+      ],
+      "answerHash": "c21fb7f28f94c75bb5827710a86312310810942442d3b5af7e5d08184d4c7b17",
+      "song": {
+        "title": "Las Cuatro Fiestas",
+        "artist": "Adolfo Echeverria, Nury Borras"
+      }
+    },
+    {
+      "id": "88049ae3-f63b-47f7-ad1c-1f01cb80d71f",
+      "type": "objeto",
+      "text": "¿Qué le dicen a Juan que se tome para que pueda bailar?",
+      "options": [
+        {
+          "id": "lgC14vkB",
+          "text": "una cerveza"
+        },
+        {
+          "id": "VpiWBWeI",
+          "text": "un jugo"
+        },
+        {
+          "id": "uHRN4Pxd",
+          "text": "un trago"
+        },
+        {
+          "id": "kotzxv28",
+          "text": "un tinto"
+        }
+      ],
+      "answerHash": "a594a97cde726713998eeaa2b41bdd2afdcedec69ced6bdcd668477697599be3",
+      "song": {
+        "title": "Las Cuatro Fiestas",
+        "artist": "Adolfo Echeverria, Nury Borras"
+      }
+    },
+    {
+      "id": "b6cdf826-d9d3-46bc-a5d0-6e649d686749",
+      "type": "objeto",
+      "text": "¿Qué ritmo le piden a Juan que baile porque llegó el carnaval?",
+      "options": [
+        {
+          "id": "RlqGXeGr",
+          "text": "la puya"
+        },
+        {
+          "id": "AE6t5ypT",
+          "text": "el porro"
+        },
+        {
+          "id": "mCWrPgbD",
+          "text": "el mapalé"
+        },
+        {
+          "id": "DrtBi3JX",
+          "text": "la cumbia"
+        }
+      ],
+      "answerHash": "0473981ba0dceb77c8f4382f0280e38b1c0880dfdfc2ad7ba2e3af3049ecb510",
+      "song": {
+        "title": "Las Cuatro Fiestas",
+        "artist": "Adolfo Echeverria, Nury Borras"
+      }
+    },
+    {
+      "id": "f5c16366-8dd2-4e38-9759-d64375e40981",
+      "type": "persona",
+      "text": "¿Para el bautizo de quién son las cinco ollas de chicha?",
+      "options": [
+        {
+          "id": "OtO7HXsQ",
+          "text": "Rosa"
+        },
+        {
+          "id": "3LmeH2V4",
+          "text": "María"
+        },
+        {
+          "id": "XdOIfJwN",
+          "text": "Juana"
+        },
+        {
+          "id": "hMv2TJQV",
+          "text": "Carmen"
+        }
+      ],
+      "answerHash": "06be0620d395946f187ba9ff1f3ae067e682f923d50f2a5b3db41e4aef0ec08c",
+      "song": {
+        "title": "Las Tapas (feat. Los Hijos de la Niña Luz)",
+        "artist": "Lisandro Meza"
+      }
+    },
+    {
+      "id": "f0d173f5-0b86-47a5-bb3e-c996888000b0",
+      "type": "objeto",
+      "text": "¿Con qué fermenta el cantante la chicha?",
+      "options": [
+        {
+          "id": "b2ArZqrB",
+          "text": "arroz"
+        },
+        {
+          "id": "zgFfu6Ky",
+          "text": "patata"
+        },
+        {
+          "id": "8ITV36HH",
+          "text": "piña"
+        },
+        {
+          "id": "kAMO3tJF",
+          "text": "maíz"
+        }
+      ],
+      "answerHash": "0c2e0fa568f1a17d5650f3cd2236da409f78767d989a9796283da5d418de6835",
+      "song": {
+        "title": "Las Tapas (feat. Los Hijos de la Niña Luz)",
+        "artist": "Lisandro Meza"
+      }
+    },
+    {
+      "id": "436da8a5-3861-458d-877a-c8de3bd92b83",
+      "type": "lugar",
+      "text": "¿De qué ciudad es el Carnaval que se pierde Azucena?",
+      "options": [
+        {
+          "id": "p1j96JXU",
+          "text": "Barranquilla"
+        },
+        {
+          "id": "spY2NNbF",
+          "text": "Cartagena"
+        },
+        {
+          "id": "qRn25y5c",
+          "text": "Santa Marta"
+        },
+        {
+          "id": "keINZ1gO",
+          "text": "Sincelejo"
+        }
+      ],
+      "answerHash": "fafe437b54f8d7cd87480ba25e26e39b61f890e43d4cf9add125b794900eafe6",
+      "song": {
+        "title": "Las Tapas (feat. Los Hijos de la Niña Luz)",
+        "artist": "Lisandro Meza"
+      }
+    },
+    {
+      "id": "69f2dc36-9129-442d-bc34-e796c69fd852",
+      "type": "objeto",
+      "text": "Las tapas se ensuciaron en el suelo. ¿Con qué le pide su negra que las lave?",
+      "options": [
+        {
+          "id": "gCa4bJAM",
+          "text": "jabón de bola"
+        },
+        {
+          "id": "C95zZu2W",
+          "text": "jabón de tierra"
+        },
+        {
+          "id": "mIaMrmQo",
+          "text": "jabón azul"
+        },
+        {
+          "id": "dobHjQsr",
+          "text": "jabón de coco"
+        }
+      ],
+      "answerHash": "a303fb07420077068b4d1a41dc53eca04a416b56253f2742096974b383ae62a9",
+      "song": {
+        "title": "Las Tapas (feat. Los Hijos de la Niña Luz)",
+        "artist": "Lisandro Meza"
+      }
+    },
+    {
+      "id": "53cdef47-99b1-4cf9-a383-cddfb8cc3f66",
+      "type": "objeto",
+      "text": "¿Por culpa de qué animal está hedionda la chicha?",
+      "options": [
+        {
+          "id": "f6rK32rG",
+          "text": "un murciélago"
+        },
+        {
+          "id": "2PFPEFSZ",
+          "text": "un gato"
+        },
+        {
+          "id": "DbIu3ErX",
+          "text": "un sapo"
+        },
+        {
+          "id": "UqYVHgXK",
+          "text": "un ratón"
+        }
+      ],
+      "answerHash": "2a09401ecbe9911a6ab41b46366d051b3077a46c5d167e186b8c236716aa4262",
+      "song": {
+        "title": "Las Tapas (feat. Los Hijos de la Niña Luz)",
+        "artist": "Lisandro Meza"
+      }
+    },
+    {
+      "id": "a66268d0-6bee-4ca0-9c52-34e4ba997578",
+      "type": "completar",
+      "text": "Completa la letra: «Porque en el mes de ___ / todo es felicidad»",
+      "options": [
+        {
+          "id": "6z3oXVt6",
+          "text": "diciembre"
+        },
+        {
+          "id": "jTq5RtZw",
+          "text": "noviembre"
+        },
+        {
+          "id": "s5Hwm5Mj",
+          "text": "enero"
+        },
+        {
+          "id": "QHoFnHeA",
+          "text": "febrero"
+        }
+      ],
+      "answerHash": "93f6458bbfc6fa281ca675f2df9bd93a16aaf0b02089934e84647f9f2f47ecc4",
+      "song": {
+        "title": "Jingle Bells",
+        "artist": "La Sonora Matancera, Celia Cruz"
+      }
+    },
+    {
+      "id": "103f6232-e358-4fc6-94b7-4bca205f2f00",
+      "type": "completar",
+      "text": "Completa la letra: «En diciembre soy feliz / y en los otros meses, ___»",
+      "options": [
+        {
+          "id": "aibjGloO",
+          "text": "más"
+        },
+        {
+          "id": "yeVkCUuW",
+          "text": "también"
+        },
+        {
+          "id": "lgg04oSr",
+          "text": "igual"
+        },
+        {
+          "id": "tTSD9RFE",
+          "text": "menos"
+        }
+      ],
+      "answerHash": "375b11b9d3c828729290bcfff7ef6d3519e012415fabfddd9963b6e7359a5ba9",
+      "song": {
+        "title": "Jingle Bells",
+        "artist": "La Sonora Matancera, Celia Cruz"
+      }
+    },
+    {
+      "id": "c531d584-c339-4eb4-8c9d-7b182080fba5",
+      "type": "lugar",
+      "text": "¿De qué país son los niños que van alegres cantando?",
+      "options": [
+        {
+          "id": "INGsTWfw",
+          "text": "Colombia"
+        },
+        {
+          "id": "gzIrqdP7",
+          "text": "Ecuador"
+        },
+        {
+          "id": "u3lpihPw",
+          "text": "Panamá"
+        },
+        {
+          "id": "4cOHJHbW",
+          "text": "Venezuela"
+        }
+      ],
+      "answerHash": "3b9168466d3634be4fd308c3f753ebe7c86160362112c842c08d6c9ec233369a",
+      "song": {
+        "title": "Alma Navideña",
+        "artist": "Fruko y Sus Tesos, Joe Arroyo"
+      }
+    },
+    {
+      "id": "434bc57a-ebf9-4ca8-8d50-dc5ef2e14ebf",
+      "type": "objeto",
+      "text": "Además de tiros, ¿con qué van los niños celebrando que llegó la Navidad?",
+      "options": [
+        {
+          "id": "tViF9JX2",
+          "text": "cohetes"
+        },
+        {
+          "id": "e6QcXEF5",
+          "text": "traqui traquis"
+        },
+        {
+          "id": "AmmPRodA",
+          "text": "voladores"
+        },
+        {
+          "id": "BOTsnZCB",
+          "text": "buscaniguas"
+        }
+      ],
+      "answerHash": "edddd8aaa28375a468700dde50af0be25eb48737bddd9d16b23b45427c207b61",
+      "song": {
+        "title": "Alma Navideña",
+        "artist": "Fruko y Sus Tesos, Joe Arroyo"
+      }
+    },
+    {
+      "id": "903ef207-ab35-45e7-ac6c-5fbdc5c5d673",
+      "type": "completar",
+      "text": "Completa la letra: «Quiero cantar con el alma, quiero cantar con ___»",
+      "options": [
+        {
+          "id": "vRes4bGs",
+          "text": "amor"
+        },
+        {
+          "id": "sizwxiiR",
+          "text": "pasión"
+        },
+        {
+          "id": "jANkTkyt",
+          "text": "fervor"
+        },
+        {
+          "id": "MFvdrgqb",
+          "text": "ternura"
+        }
+      ],
+      "answerHash": "5b9efc8b5516e82456d96473cf52346974526116807635dbca8489e2ca34633d",
+      "song": {
+        "title": "Alma Navideña",
+        "artist": "Fruko y Sus Tesos, Joe Arroyo"
+      }
+    },
+    {
+      "id": "37c44ac5-059d-4f64-a862-2e20a3c5686d",
+      "type": "otro",
+      "text": "Además de los problemas de actualidad, ¿qué pide el cantante que se acabe ya?",
+      "options": [
+        {
+          "id": "W19jmQJY",
+          "text": "la tristeza"
+        },
+        {
+          "id": "PrcP56Uj",
+          "text": "la guerra"
+        },
+        {
+          "id": "tFpBLxVt",
+          "text": "el hambre"
+        },
+        {
+          "id": "aTboF4ym",
+          "text": "la pobreza"
+        }
+      ],
+      "answerHash": "03985a69873765f5e371427465fe863722c98996ddf78934037fe33b43cedc5f",
+      "song": {
+        "title": "Alma Navideña",
+        "artist": "Fruko y Sus Tesos, Joe Arroyo"
+      }
+    },
+    {
+      "id": "20771684-9983-4f10-a0f5-f5b0006a2484",
+      "type": "persona",
+      "text": "¿Quién ha llegado en «esta mi noche buena», según la canción?",
+      "options": [
+        {
+          "id": "5oB5yQbB",
+          "text": "San José"
+        },
+        {
+          "id": "P97cN2xe",
+          "text": "los Reyes Magos"
+        },
+        {
+          "id": "CZh7SWe5",
+          "text": "el niño Dios"
+        },
+        {
+          "id": "V0XfdrEu",
+          "text": "Papá Noel"
+        }
+      ],
+      "answerHash": "f9b147acbdb8efd6494d1d35a5d0b9246d1afb3c83d403388cc1835320d50d04",
+      "song": {
+        "title": "Alma Navideña",
+        "artist": "Fruko y Sus Tesos, Joe Arroyo"
+      }
+    },
+    {
+      "id": "d3f1c8de-86cf-4f64-9d17-21c06d5f5593",
+      "type": "objeto",
+      "text": "¿Qué juguete le piden al Niño Dios que les mande?",
+      "options": [
+        {
+          "id": "ywY5JHxG",
+          "text": "un camioncito"
+        },
+        {
+          "id": "0TVODEaF",
+          "text": "una bicicleta"
+        },
+        {
+          "id": "T07gsBpa",
+          "text": "un trencito"
+        },
+        {
+          "id": "wSOv4HsS",
+          "text": "un balón"
+        }
+      ],
+      "answerHash": "273e9640a9ec47b8320d4767e611f2abf6d1b0359148d0eae47f982cb99b449e",
+      "song": {
+        "title": "El Niño Dios",
+        "artist": "Joe Arroyo, La Verdad"
+      }
+    },
+    {
+      "id": "eaafd49a-030b-47e4-8ff9-8cb93c65d915",
+      "type": "objeto",
+      "text": "¿Qué le piden al Niño Dios para la hermana?",
+      "options": [
+        {
+          "id": "Vtzn2VTa",
+          "text": "muñeca"
+        },
+        {
+          "id": "YLld1ttm",
+          "text": "patineta"
+        },
+        {
+          "id": "0Epodub3",
+          "text": "osito"
+        },
+        {
+          "id": "CI4RoiOu",
+          "text": "cocinita"
+        }
+      ],
+      "answerHash": "800d1a53b269c77963e9405867e65d3b0874e034c981b3eb975d35932cc2166f",
+      "song": {
+        "title": "El Niño Dios",
+        "artist": "Joe Arroyo, La Verdad"
+      }
+    },
+    {
+      "id": "fb5c1f45-5c76-4e82-8cb8-0a0ffdae9a9d",
+      "type": "otro",
+      "text": "¿Qué estaban haciendo ayer todos los niños, muy juntitos?",
+      "options": [
+        {
+          "id": "mb7G1PPQ",
+          "text": "Escribiendo para el Cielo"
+        },
+        {
+          "id": "lFRQcuSi",
+          "text": "Rezando en la iglesia"
+        },
+        {
+          "id": "SR1I3yV6",
+          "text": "Armando el pesebre"
+        },
+        {
+          "id": "FpHV1uY2",
+          "text": "Cantando aguinaldos"
+        }
+      ],
+      "answerHash": "648d8e131248068919a371a0fffa26207eedf5537e4aac16a793c94ad0cf04ac",
+      "song": {
+        "title": "El Niño Dios",
+        "artist": "Joe Arroyo, La Verdad"
+      }
+    },
+    {
+      "id": "8d6f4998-901b-4c71-9cb1-6d99d2fd4191",
+      "type": "completar",
+      "text": "Completa la letra: «Tener pa' los regalitos, / y adornarte tu ___»",
+      "options": [
+        {
+          "id": "mckIQ9lp",
+          "text": "Pesebre"
+        },
+        {
+          "id": "KbP4IttT",
+          "text": "arbolito"
+        },
+        {
+          "id": "XDdX33w2",
+          "text": "casita"
+        },
+        {
+          "id": "tlvKJBzO",
+          "text": "altar"
+        }
+      ],
+      "answerHash": "69c7402fc9c4e80f529acc09579ed7992a8b479643651acaa452bd5241c11dd7",
+      "song": {
+        "title": "El Niño Dios",
+        "artist": "Joe Arroyo, La Verdad"
+      }
+    },
+    {
+      "id": "c6ad6fc2-3ee5-49c4-ba99-7d1155363e77",
+      "type": "objeto",
+      "text": "Al llegar la Nochebuena, ¿qué le pide el cantante al Niño Dios que lo alumbre?",
+      "options": [
+        {
+          "id": "obUmzd6F",
+          "text": "tu farol"
+        },
+        {
+          "id": "5w9aEC2T",
+          "text": "tu lámpara"
+        },
+        {
+          "id": "t23mnhRG",
+          "text": "tu vela"
+        },
+        {
+          "id": "nEe1sHSh",
+          "text": "tu estrella"
+        }
+      ],
+      "answerHash": "30e1fe6d9ef52293dc411c08a01eeffb89ebbc7d54da66baa9129208faf71eb1",
+      "song": {
+        "title": "El Niño Dios",
+        "artist": "Joe Arroyo, La Verdad"
+      }
+    },
+    {
+      "id": "761c8a9c-ec39-4735-89d7-5707be8c034c",
+      "type": "persona",
+      "text": "Antes de que termine el año, ¿a quién va corriendo a abrazar el cantante?",
+      "options": [
+        {
+          "id": "LHgab8Yf",
+          "text": "mi mamá"
+        },
+        {
+          "id": "EnNztAn9",
+          "text": "mi abuela"
+        },
+        {
+          "id": "QyexoLAP",
+          "text": "mi papá"
+        },
+        {
+          "id": "rNNBVMGi",
+          "text": "mi novia"
+        }
+      ],
+      "answerHash": "72de395498fdd9357e9d4771150896b36804256a1bea2953070d95e0ceac02bd",
+      "song": {
+        "title": "Cinco pa las Doce",
+        "artist": "Aníbal Velásquez"
+      }
+    },
+    {
+      "id": "b9ed87c4-6fde-4b14-844e-8dac4b06bf70",
+      "type": "objeto",
+      "text": "¿Qué está sonando para anunciar que el año viejo se va?",
+      "options": [
+        {
+          "id": "4CbgCTGI",
+          "text": "Las campanas de la Iglesia"
+        },
+        {
+          "id": "InCdUfE8",
+          "text": "Los tambores de la banda"
+        },
+        {
+          "id": "qhSkkQTA",
+          "text": "Las sirenas del pueblo"
+        },
+        {
+          "id": "sbxMiIHu",
+          "text": "Los cohetes del parque"
+        }
+      ],
+      "answerHash": "104d8482f275b5084450b002141db8e3a2ea4c5fed4e1755ecc9d57bd9fc54b7",
+      "song": {
+        "title": "Cinco pa las Doce",
+        "artist": "Aníbal Velásquez"
+      }
+    },
+    {
+      "id": "4d76ab17-19e9-4401-a42d-bbc8e647e2ae",
+      "type": "persona",
+      "text": "¿Quién espera al cantante en las noches de su eterna Navidad?",
+      "options": [
+        {
+          "id": "xoJTYaVJ",
+          "text": "Una tierna niña"
+        },
+        {
+          "id": "LHi7mxM7",
+          "text": "Una dulce novia"
+        },
+        {
+          "id": "lTmgOdlK",
+          "text": "Una linda viejecita"
+        },
+        {
+          "id": "PAHGocem",
+          "text": "Una linda morenita"
+        }
+      ],
+      "answerHash": "c7decf83094390bb88a0a70767fc56f28abaed6e49dc5af3c476eecce6b02ce9",
+      "song": {
+        "title": "Cinco pa las Doce",
+        "artist": "Aníbal Velásquez"
+      }
+    },
+    {
+      "id": "3e166196-2e75-4b57-85c6-ac894d5e550c",
+      "type": "lugar",
+      "text": "Faltando poco para la medianoche, ¿de dónde pide perdón por irse el cantante?",
+      "options": [
+        {
+          "id": "ACdblfr3",
+          "text": "la misa"
+        },
+        {
+          "id": "M8P4ZUFL",
+          "text": "la fiesta"
+        },
+        {
+          "id": "dnoRGSOG",
+          "text": "la verbena"
+        },
+        {
+          "id": "5Jm77B7T",
+          "text": "la parranda"
+        }
+      ],
+      "answerHash": "d63f5587ead6b08b4e37a6baf7c2c2f1f8259f1aa0893305281dbdb243c0cda8",
+      "song": {
+        "title": "Cinco pa las Doce",
+        "artist": "Aníbal Velásquez"
+      }
+    },
+    {
+      "id": "10a80dc4-827a-4eab-94bf-523cd275de21",
+      "type": "lugar",
+      "text": "¿Hacia dónde se va corriendo el cantante cuando el año va a terminar?",
+      "options": [
+        {
+          "id": "Ci4y23NB",
+          "text": "a mi casa"
+        },
+        {
+          "id": "Y9e94AAp",
+          "text": "a la plaza"
+        },
+        {
+          "id": "X0BifBiW",
+          "text": "a la iglesia"
+        },
+        {
+          "id": "CY9hXtGN",
+          "text": "al parque"
+        }
+      ],
+      "answerHash": "3966f8b6638a5b58a6dff97f0bc90462f640914c46c0d2c61c01cd588f900946",
+      "song": {
+        "title": "Cinco pa las Doce",
+        "artist": "Aníbal Velásquez"
+      }
+    },
+    {
+      "id": "f4d487de-9a10-42c1-923c-e3a052ab0ac3",
+      "type": "persona",
+      "text": "¿A la casa de quién se va el cantante a guarachar?",
+      "options": [
+        {
+          "id": "S1DjoTQ5",
+          "text": "Pablo"
+        },
+        {
+          "id": "sEYchnvx",
+          "text": "Ramón"
+        },
+        {
+          "id": "mZHWxseu",
+          "text": "Pedro"
+        },
+        {
+          "id": "DG9LhANR",
+          "text": "Juan"
+        }
+      ],
+      "answerHash": "8c472150d7d82250a3843892aacce28e2bb4eac030ad25ed854ca3333803299a",
+      "song": {
+        "title": "Bella Es la Navidad",
+        "artist": "Ricardo Ray, Bobby Cruz"
+      }
+    },
+    {
+      "id": "4af7aab5-53e2-471f-9966-c53692f8b868",
+      "type": "objeto",
+      "text": "¿Qué comida habrá en la fiesta en casa de la comae'?",
+      "options": [
+        {
+          "id": "VaWIFCfK",
+          "text": "arroz con pollo"
+        },
+        {
+          "id": "iKYgH0eV",
+          "text": "arroz con gandules"
+        },
+        {
+          "id": "DkWSTEeA",
+          "text": "pasteles de yuca"
+        },
+        {
+          "id": "nFo4g5r9",
+          "text": "pernil asado"
+        }
+      ],
+      "answerHash": "620c7249aa02f96216803c2c1166e1738fc84543426042a17f4de7288e397049",
+      "song": {
+        "title": "Bella Es la Navidad",
+        "artist": "Ricardo Ray, Bobby Cruz"
+      }
+    },
+    {
+      "id": "5bd16a1a-cfc1-4b73-8e38-1757f021f3bd",
+      "type": "persona",
+      "text": "¿Quiénes siempre vienen con muchos regalos para los niños?",
+      "options": [
+        {
+          "id": "b8MMz1fb",
+          "text": "los reyes magos"
+        },
+        {
+          "id": "3kP5l3TX",
+          "text": "los ángeles"
+        },
+        {
+          "id": "SpT8GB7B",
+          "text": "los pastores"
+        },
+        {
+          "id": "wn0JCdwl",
+          "text": "los parranderos"
+        }
+      ],
+      "answerHash": "c9dc3bf5bf53fb06c539bf53fcb12aaef9944ca1664dbd9c2c743fdf2cd3dfb7",
+      "song": {
+        "title": "Bella Es la Navidad",
+        "artist": "Ricardo Ray, Bobby Cruz"
+      }
+    },
+    {
+      "id": "d0f8bb36-003e-4939-87cd-41c0bee306bc",
+      "type": "persona",
+      "text": "Junto a Junior Vásquez y Manolín Martínez, ¿a quién saluda el cantante?",
+      "options": [
+        {
+          "id": "hMHsUq2S",
+          "text": "Carlos Ortiz"
+        },
+        {
+          "id": "AwGNGWXH",
+          "text": "Carlos Delgado"
+        },
+        {
+          "id": "tLocU0hP",
+          "text": "Carlos Colón"
+        },
+        {
+          "id": "2I05asLJ",
+          "text": "Carlos Santana"
+        }
+      ],
+      "answerHash": "4ece74517f5c9c915a411abe0af61f3a59f1619300ba171f5ee2f96d98f7ba89",
+      "song": {
+        "title": "Bella Es la Navidad",
+        "artist": "Ricardo Ray, Bobby Cruz"
+      }
+    },
+    {
+      "id": "7a0effd6-ba3a-48b7-8a6a-1a98c389feb4",
+      "type": "completar",
+      "text": "Completa la letra: «Y le ruego a Dios por la humanidad / Gloria en las alturas y en la tierra ___»",
+      "options": [
+        {
+          "id": "ZXPZuruQ",
+          "text": "paz"
+        },
+        {
+          "id": "MCC2s9b4",
+          "text": "luz"
+        },
+        {
+          "id": "ROBsXtBQ",
+          "text": "fe"
+        },
+        {
+          "id": "nxEyKz8D",
+          "text": "amor"
+        }
+      ],
+      "answerHash": "3f36fe48be6e396c426f4da52201fd78fbf0e41546c18e1772111bbe45440ce2",
+      "song": {
+        "title": "Bella Es la Navidad",
+        "artist": "Ricardo Ray, Bobby Cruz"
+      }
+    },
+    {
+      "id": "29a29981-8fa6-4edf-8bc7-8d25655dec3d",
+      "type": "objeto",
+      "text": "¿Qué va repicando y cantando alegre en Navidad?",
+      "options": [
+        {
+          "id": "eO7Mz1Cl",
+          "text": "Campanitas"
+        },
+        {
+          "id": "flD1croK",
+          "text": "Pajaritos"
+        },
+        {
+          "id": "e99ajJlD",
+          "text": "Maraquitas"
+        },
+        {
+          "id": "G8TqqbBG",
+          "text": "Tamborcitos"
+        }
+      ],
+      "answerHash": "6995d5ad758cfa9f8ae70897adec951cbd0a2087c052d07a25eddd0891764b16",
+      "song": {
+        "title": "Navidad",
+        "artist": "Aníbal Velásquez"
+      }
+    },
+    {
+      "id": "fbdfc247-65a9-4f59-b179-096e59b24160",
+      "type": "persona",
+      "text": "¿Quién es «aquella viejita que tanto adoré»?",
+      "options": [
+        {
+          "id": "lDCGcW0P",
+          "text": "Mi abuela querida"
+        },
+        {
+          "id": "LPIkhJlp",
+          "text": "Mi madrina santa"
+        },
+        {
+          "id": "a9DIFdD2",
+          "text": "Mi tía del campo"
+        },
+        {
+          "id": "badYtPjs",
+          "text": "Mi madre del alma"
+        }
+      ],
+      "answerHash": "9be5613326697cc5a7a65ff3a5613a3a62e9c8e14bdae59535122372b37b03ee",
+      "song": {
+        "title": "Navidad",
+        "artist": "Aníbal Velásquez"
+      }
+    },
+    {
+      "id": "f0a451aa-f606-4d19-bb17-2ac5c94bbcf0",
+      "type": "persona",
+      "text": "Cuando llegue Nochebuena, ¿a la casa de quién se va el cantante?",
+      "options": [
+        {
+          "id": "qruLSRja",
+          "text": "Germán"
+        },
+        {
+          "id": "qUxcN8XD",
+          "text": "Simón"
+        },
+        {
+          "id": "UE63omka",
+          "text": "Ramón"
+        },
+        {
+          "id": "x7VfW1BS",
+          "text": "Tomás"
+        }
+      ],
+      "answerHash": "8460dcbf54d69e89988f6a0a4552c953e07c14013960d736be066358be4e75f5",
+      "song": {
+        "title": "El Seis Chorreao",
+        "artist": "Richie Ray & Bobby Cruz"
+      }
+    },
+    {
+      "id": "e126f8c8-02b7-45bf-b6be-db5b767976ee",
+      "type": "objeto",
+      "text": "¿Qué parte del lechón piensa comerse el cantante?",
+      "options": [
+        {
+          "id": "tVjj47yc",
+          "text": "la patica"
+        },
+        {
+          "id": "3GJxjyjQ",
+          "text": "el rabito"
+        },
+        {
+          "id": "X3i4tXHC",
+          "text": "la orejita"
+        },
+        {
+          "id": "FHi1Sqli",
+          "text": "el cuerito"
+        }
+      ],
+      "answerHash": "3933b5b4fc6f7fd5c6b311b8ee7537a3e46a999fc4efb9af4c2317e5fa5cf18e",
+      "song": {
+        "title": "El Seis Chorreao",
+        "artist": "Richie Ray & Bobby Cruz"
+      }
+    },
+    {
+      "id": "2765705f-a253-4925-979a-ab109c497898",
+      "type": "objeto",
+      "text": "¿Qué postre va a comer en casa de Ramón?",
+      "options": [
+        {
+          "id": "XeuJSCqt",
+          "text": "flan de coco"
+        },
+        {
+          "id": "RoLd1KsP",
+          "text": "tembleque"
+        },
+        {
+          "id": "1ktQFNIN",
+          "text": "arroz con dulce"
+        },
+        {
+          "id": "h8uSdh9j",
+          "text": "majarete"
+        }
+      ],
+      "answerHash": "0d360aa881dbf831971862dc2d49ab2f1a45192ec940ce9791e2d56bf787af5f",
+      "song": {
+        "title": "El Seis Chorreao",
+        "artist": "Richie Ray & Bobby Cruz"
+      }
+    },
+    {
+      "id": "659d8d11-60c7-4a98-9af3-c298084e2a38",
+      "type": "persona",
+      "text": "¿Quién cocina los pasteles bien picantes?",
+      "options": [
+        {
+          "id": "QLIo0iVt",
+          "text": "Mima"
+        },
+        {
+          "id": "7PjuYqK1",
+          "text": "Rosa"
+        },
+        {
+          "id": "qqNYmbtg",
+          "text": "Fela"
+        },
+        {
+          "id": "jKH9R7aE",
+          "text": "Flor"
+        }
+      ],
+      "answerHash": "bfbc6bee2bf6162442f6e10c96b11cf9abff9a9b243dc6042be04460018e1bc9",
+      "song": {
+        "title": "El Seis Chorreao",
+        "artist": "Richie Ray & Bobby Cruz"
+      }
+    },
+    {
+      "id": "e0fcbf10-12aa-4106-81e2-8e9b4c9b9428",
+      "type": "objeto",
+      "text": "¿Qué turrón habrá en abundancia, según la canción?",
+      "options": [
+        {
+          "id": "TvBqlM3j",
+          "text": "alicante"
+        },
+        {
+          "id": "6903kZjC",
+          "text": "de Jijona"
+        },
+        {
+          "id": "HCPlTX1g",
+          "text": "de yema"
+        },
+        {
+          "id": "qu0YH87H",
+          "text": "de maní"
+        }
+      ],
+      "answerHash": "64bc70e9e8e47f4bac1123c6bcfeb9a908a9e01c490a7db10870b98c9319b5fc",
+      "song": {
+        "title": "El Seis Chorreao",
+        "artist": "Richie Ray & Bobby Cruz"
+      }
+    },
+    {
+      "id": "ff9f0bab-e824-46e7-b62a-da2b474551da",
+      "type": "objeto",
+      "text": "¿De qué color es la burra que le dejó el año viejo?",
+      "options": [
+        {
+          "id": "E9dBHAvB",
+          "text": "blanca"
+        },
+        {
+          "id": "GptpCm6m",
+          "text": "parda"
+        },
+        {
+          "id": "vL4rEnKI",
+          "text": "negra"
+        },
+        {
+          "id": "zc2bgUVH",
+          "text": "mora"
+        }
+      ],
+      "answerHash": "14c678e445c5d37338b94b60bc0a3dd160eb536790d8ee21f759dd1eeae5c1a8",
+      "song": {
+        "title": "El Año Viejo",
+        "artist": "Tony Camargo"
+      }
+    },
+    {
+      "id": "8ae3456b-ffd6-4ea7-9719-0d4eb6568c6b",
+      "type": "persona",
+      "text": "Además de los animales, ¿qué le dejó el año viejo al cantante?",
+      "options": [
+        {
+          "id": "Bg9Ot1WT",
+          "text": "una buena suegra"
+        },
+        {
+          "id": "KMcveY5B",
+          "text": "una buena finca"
+        },
+        {
+          "id": "GrtVRfET",
+          "text": "una buena esposa"
+        },
+        {
+          "id": "35HVXIkb",
+          "text": "una buena cosecha"
+        }
+      ],
+      "answerHash": "88dc2ca4243a9bcbf4f1cbe3bc3dbe2cf324c078ba61329afb0b477055a8fccc",
+      "song": {
+        "title": "El Año Viejo",
+        "artist": "Tony Camargo"
+      }
+    },
+    {
+      "id": "7b8db2a1-336d-4a52-a13a-969f420075a0",
+      "type": "objeto",
+      "text": "¿Cuál es el primer animal que le dejó el año viejo?",
+      "options": [
+        {
+          "id": "LC3rlkrO",
+          "text": "una vaca"
+        },
+        {
+          "id": "qlNgmTLo",
+          "text": "una chiva"
+        },
+        {
+          "id": "MEMC260U",
+          "text": "un gallo"
+        },
+        {
+          "id": "TatspYjL",
+          "text": "una mula"
+        }
+      ],
+      "answerHash": "9e1b653dbe2974d9033f2061d0ba02ba7ceb7e791974e728fb73785b772d3e5f",
+      "song": {
+        "title": "El Año Viejo",
+        "artist": "Tony Camargo"
+      }
+    },
+    {
+      "id": "3c78c88e-7eca-42b3-a727-d8793a430340",
+      "type": "otro",
+      "text": "¿En qué noche, según la canción, todo el mundo canta?",
+      "options": [
+        {
+          "id": "KWpgFDL3",
+          "text": "noche de brujas"
+        },
+        {
+          "id": "vXm7vYYp",
+          "text": "noche de reyes"
+        },
+        {
+          "id": "q0Nx1YwS",
+          "text": "noche de San Juan"
+        },
+        {
+          "id": "cWQb44qp",
+          "text": "noche de velitas"
+        }
+      ],
+      "answerHash": "468fa0c4c1b8f8eafa3f173bae7afdb16977980f92ea74f27541f0f87c3185bf",
+      "song": {
+        "title": "Cantares De Navidad",
+        "artist": "Billo's Caracas Boys, Cheo Garcia"
+      }
+    },
+    {
+      "id": "92e5917a-417b-43c9-bb92-66b12e6ce80e",
+      "type": "lugar",
+      "text": "¿Dónde quiere pasar el cantante el Año Nuevo contigo?",
+      "options": [
+        {
+          "id": "jmgLtv4L",
+          "text": "en la playa"
+        },
+        {
+          "id": "YM2Jdt5j",
+          "text": "en la montaña"
+        },
+        {
+          "id": "MTqK3Dlp",
+          "text": "en la sabana"
+        },
+        {
+          "id": "mXRVqZgw",
+          "text": "en el pueblo"
+        }
+      ],
+      "answerHash": "b338c270024853c1ed3995f86c87554ba86dbd68cf2564622fb998deb5b1437a",
+      "song": {
+        "title": "La Vispera De Año Nuevo",
+        "artist": "Billo's Caracas Boys, Cheo Garcia"
+      }
+    },
+    {
+      "id": "cde42f85-e5b4-48c0-abc9-9ee2a162d7ce",
+      "type": "objeto",
+      "text": "Después de un lechón muy bueno, ¿qué más va a comprarle el cantante a la mulata?",
+      "options": [
+        {
+          "id": "ex6DkdwJ",
+          "text": "Un guanaco"
+        },
+        {
+          "id": "5fcBCoRT",
+          "text": "Un chivo"
+        },
+        {
+          "id": "STinfRm9",
+          "text": "Un conejo"
+        },
+        {
+          "id": "hSrMT5R1",
+          "text": "Un pavo"
+        }
+      ],
+      "answerHash": "9b3e6407753f27863dee9d8f1495388d4780b33709939821e349f354f6a82f61",
+      "song": {
+        "title": "En la Nochebuena",
+        "artist": "La Sonora Matancera"
+      }
+    },
+    {
+      "id": "9f420252-351c-425b-8636-047d6fddb0d2",
+      "type": "objeto",
+      "text": "¿Con qué se sirve la yuca en esta Nochebuena?",
+      "options": [
+        {
+          "id": "CmqxSpNv",
+          "text": "mojo de ajo"
+        },
+        {
+          "id": "otMWNG8K",
+          "text": "hogao"
+        },
+        {
+          "id": "YSLk0L13",
+          "text": "mantequilla"
+        },
+        {
+          "id": "iotslYEl",
+          "text": "queso derretido"
+        }
+      ],
+      "answerHash": "fae7953aaa6ef58aaf3fd82f4e35987ee25e5b79418d88707532a10c90df9c85",
+      "song": {
+        "title": "En la Nochebuena",
+        "artist": "La Sonora Matancera"
+      }
+    },
+    {
+      "id": "cd4741eb-5684-482d-9cda-7163270f964f",
+      "type": "persona",
+      "text": "¿A qué virgencita le piden que los libre de todo mal?",
+      "options": [
+        {
+          "id": "s3KBBmGp",
+          "text": "Coromoto"
+        },
+        {
+          "id": "7hMZhwNQ",
+          "text": "Guadalupe"
+        },
+        {
+          "id": "Q4l7Heuw",
+          "text": "Chiquinquirá"
+        },
+        {
+          "id": "Da30uxES",
+          "text": "Alta Gracia"
+        }
+      ],
+      "answerHash": "637da214c2a9f6fa11b8540ff88a01b9015ad8d33138d5e60d41f102adf8b05b",
+      "song": {
+        "title": "Aguinaldo Antillano",
+        "artist": "La Sonora Matancera"
+      }
+    },
+    {
+      "id": "76daf118-58ca-4f19-b2e9-046c52fd5a7f",
+      "type": "lugar",
+      "text": "¿Qué tierra «bella» dice la parranda que viva, junto a todos sus habitantes?",
+      "options": [
+        {
+          "id": "jfXfbTFH",
+          "text": "Trinidad"
+        },
+        {
+          "id": "zOefFxEs",
+          "text": "Jamaica"
+        },
+        {
+          "id": "9xpPjILk",
+          "text": "Margarita"
+        },
+        {
+          "id": "uNWINqqX",
+          "text": "Borinquen"
+        }
+      ],
+      "answerHash": "90a1be87934bbb6fb625a92f11b86c29388f95388e14aaeace788169c529aad5",
+      "song": {
+        "title": "Aguinaldo Antillano",
+        "artist": "La Sonora Matancera"
+      }
+    },
+    {
+      "id": "0ee75b07-35b4-44b8-bb37-4a411e83a7ba",
+      "type": "persona",
+      "text": "¿A qué virgencita le piden que cubra con su santo manto a Cuba?",
+      "options": [
+        {
+          "id": "FuWcjjEh",
+          "text": "del Carmen"
+        },
+        {
+          "id": "RbBJ1DBw",
+          "text": "del Rosario"
+        },
+        {
+          "id": "FZZKHj3t",
+          "text": "del cobre"
+        },
+        {
+          "id": "ZLGj4G8u",
+          "text": "de Regla"
+        }
+      ],
+      "answerHash": "a25101116bb00977451a278b7e89511686ca016f2b3212e6411f0372fb1595eb",
+      "song": {
+        "title": "Aguinaldo Antillano",
+        "artist": "La Sonora Matancera"
+      }
+    },
+    {
+      "id": "ea922577-4cd3-4a38-a935-1e7540de205c",
+      "type": "otro",
+      "text": "Según la parranda, Cuba es tierra del son, de la rumba y de…",
+      "options": [
+        {
+          "id": "Q2lS6N3P",
+          "text": "las mujeres lindas"
+        },
+        {
+          "id": "epBsmERu",
+          "text": "las playas blancas"
+        },
+        {
+          "id": "em5AdmoG",
+          "text": "la caña dulce"
+        },
+        {
+          "id": "7qUkFHzq",
+          "text": "los buenos tabacos"
+        }
+      ],
+      "answerHash": "4a2b52984671722ca2838ec474c5fedd25ac25a59102314a5a2ad139f1f98127",
+      "song": {
+        "title": "Aguinaldo Antillano",
+        "artist": "La Sonora Matancera"
+      }
+    },
+    {
+      "id": "0c7572ec-d458-4a95-815c-481d2ff04740",
+      "type": "objeto",
+      "text": "¿Con qué ave compara el cantante a su tierra?",
+      "options": [
+        {
+          "id": "TvtckIft",
+          "text": "gaviota triste"
+        },
+        {
+          "id": "xLwYG8PK",
+          "text": "garza dormida"
+        },
+        {
+          "id": "zKt0R1hN",
+          "text": "paloma blanca"
+        },
+        {
+          "id": "tMrZXjmG",
+          "text": "golondrina"
+        }
+      ],
+      "answerHash": "8a39fa14bd89dc51e6da914802286b4239eaf166292d0f73d358b53fc35c563d",
+      "song": {
+        "title": "Canto a Borínquen",
+        "artist": "Héctor Lavoe, Willie Colón, Yomo Toro"
+      }
+    },
+    {
+      "id": "9248caf8-0f5c-4e6d-86f6-5af8bba6a624",
+      "type": "lugar",
+      "text": "A qué país le canta desde la otra vida?",
+      "options": [
+        {
+          "id": "Qdj1YvAq",
+          "text": "Jamaica"
+        },
+        {
+          "id": "7kC3QyhS",
+          "text": "Puerto Rico"
+        },
+        {
+          "id": "ROLtwVgj",
+          "text": "Cuba"
+        },
+        {
+          "id": "lHowKcv3",
+          "text": "Quisqueya"
+        }
+      ],
+      "answerHash": "de47f5754cd29056209b0fa2d8baccb52242d2afae8fa13996e407682696fd61",
+      "song": {
+        "title": "Canto a Borínquen",
+        "artist": "Héctor Lavoe, Willie Colón, Yomo Toro"
+      }
+    },
+    {
+      "id": "5dc8b4d4-a9af-4a6b-b263-88973e2331e6",
+      "type": "objeto",
+      "text": "Además de pastel y lechón, ¿qué arroz se come en esta fiesta?",
+      "options": [
+        {
+          "id": "WNOoZjIB",
+          "text": "Arroz con pollo"
+        },
+        {
+          "id": "uDWebkeA",
+          "text": "Arroz con habichuelas"
+        },
+        {
+          "id": "KqVdhffG",
+          "text": "Arroz con gandules"
+        },
+        {
+          "id": "aNq0bnkT",
+          "text": "Arroz con coco"
+        }
+      ],
+      "answerHash": "79260d985834ed47e387b3972725d24c5ca4973467ea30b722c475d80b3f2a5f",
+      "song": {
+        "title": "La Fiesta de Pilito (A Comer Pasteles, Comer Lechon)",
+        "artist": "El Gran Combo de Puerto Rico"
+      }
+    },
+    {
+      "id": "ac5c4578-9a94-49be-94a7-ba1cce1d9ddd",
+      "type": "objeto",
+      "text": "¿Qué embutido piden que venga a la fiesta?",
+      "options": [
+        {
+          "id": "iCIOyWpN",
+          "text": "chorizo"
+        },
+        {
+          "id": "viXYB2wF",
+          "text": "longaniza"
+        },
+        {
+          "id": "vjmbNjAm",
+          "text": "butifarra"
+        },
+        {
+          "id": "wPoE9ufU",
+          "text": "morcilla"
+        }
+      ],
+      "answerHash": "e730e43c6072ee4ec431f386a66aa2ae9b7102828df83e2d88f0c35e1a80f085",
+      "song": {
+        "title": "La Fiesta de Pilito (A Comer Pasteles, Comer Lechon)",
+        "artist": "El Gran Combo de Puerto Rico"
+      }
+    },
+    {
+      "id": "0f56f102-acb2-4244-99c3-75494bcd784a",
+      "type": "otro",
+      "text": "Según la canción, ¿durante qué meses solo hay tiempo para trabajar?",
+      "options": [
+        {
+          "id": "6m3pRSuB",
+          "text": "De febrero a octubre"
+        },
+        {
+          "id": "TH93ExlQ",
+          "text": "De marzo a noviembre"
+        },
+        {
+          "id": "XNNj7NHj",
+          "text": "De enero a octubre"
+        },
+        {
+          "id": "0XqRDT7v",
+          "text": "De enero a noviembre"
+        }
+      ],
+      "answerHash": "6018650ee6a1b69a5af222cdfaf8fda40a478702cf276a8245268555c333b6e9",
+      "song": {
+        "title": "La Fiesta de Pilito (A Comer Pasteles, Comer Lechon)",
+        "artist": "El Gran Combo de Puerto Rico"
+      }
+    },
+    {
+      "id": "0a0bb6ac-733d-4868-8de9-b992db6fc5d3",
+      "type": "lugar",
+      "text": "«No se apuren que la Navidad…» ¿dónde está?",
+      "options": [
+        {
+          "id": "HlyMR9aq",
+          "text": "En el patio de la casa"
+        },
+        {
+          "id": "LUOYG7QQ",
+          "text": "Detrás de la puerta"
+        },
+        {
+          "id": "NcVP5n57",
+          "text": "A la vuelta de la esquina"
+        },
+        {
+          "id": "yq1WZfnV",
+          "text": "Al final del camino"
+        }
+      ],
+      "answerHash": "82ae6c53bea3f09300995c7ad3f5f3f6afbf06b7041891f0ef2d1f6be265e815",
+      "song": {
+        "title": "La Fiesta de Pilito (A Comer Pasteles, Comer Lechon)",
+        "artist": "El Gran Combo de Puerto Rico"
+      }
+    },
+    {
+      "id": "00c85645-f48d-4938-9861-e59e3ce8fe5f",
+      "type": "lugar",
+      "text": "¿Quién se va «pa' aquí y pa' allá» a comer pastel y lechón?",
+      "options": [
+        {
+          "id": "d9IdUfAh",
+          "text": "Todo Puerto Rico"
+        },
+        {
+          "id": "DZIpGE9p",
+          "text": "Todo Bayamón"
+        },
+        {
+          "id": "4nldpTAC",
+          "text": "Todo el barrio"
+        },
+        {
+          "id": "DOSbCqyi",
+          "text": "Toda Santurce"
+        }
+      ],
+      "answerHash": "aaf6c697842ed31db6a19077d23187101e4dc034cb7f61c89ef1e56cbac37e40",
+      "song": {
+        "title": "La Fiesta de Pilito (A Comer Pasteles, Comer Lechon)",
+        "artist": "El Gran Combo de Puerto Rico"
+      }
+    },
+    {
+      "id": "53be52ee-a058-4d66-8f56-6ede0c9a4ed3",
+      "type": "lugar",
+      "text": "Según la canción, ¿de dónde es la bomba navideña?",
+      "options": [
+        {
+          "id": "GI64H5Ws",
+          "text": "puertorriqueña"
+        },
+        {
+          "id": "t71082OZ",
+          "text": "panameña"
+        },
+        {
+          "id": "sb0CiIGE",
+          "text": "cubana"
+        },
+        {
+          "id": "ivGktSIL",
+          "text": "dominicana"
+        }
+      ],
+      "answerHash": "fe29f9bbe7a8c577fc6c7d6d48b916b42e2c3d0c9f2de4c6aaf46f8c04f15630",
+      "song": {
+        "title": "Bomba en Navidad",
+        "artist": "Richie Ray & Bobby Cruz"
+      }
+    },
+    {
+      "id": "482d57dd-9d5a-4d2e-b08a-0ad9d86200f3",
+      "type": "otro",
+      "text": "¿Cómo dice el cantante que se baila la bomba?",
+      "options": [
+        {
+          "id": "4FpdKAkg",
+          "text": "dando vueltas"
+        },
+        {
+          "id": "rcwHPNVE",
+          "text": "en la punta 'el pie"
+        },
+        {
+          "id": "ypy4jTrg",
+          "text": "de medio lado"
+        },
+        {
+          "id": "Dv3LDXaC",
+          "text": "con las manos en alto"
+        }
+      ],
+      "answerHash": "ce7089fbf8c60cf19d55e987ab5065af45ae87f94781aad7ec2b8cb6bb32154d",
+      "song": {
+        "title": "Bomba en Navidad",
+        "artist": "Richie Ray & Bobby Cruz"
+      }
+    },
+    {
+      "id": "43721989-f5b0-4ed5-b277-c40f519d93af",
+      "type": "persona",
+      "text": "¿A quién le gustaría cantarle el cantante para decirle «como hermano» de qué es el sabor?",
+      "options": [
+        {
+          "id": "j6Cu6gFR",
+          "text": "un americano"
+        },
+        {
+          "id": "C1s2Me3a",
+          "text": "un europeo"
+        },
+        {
+          "id": "2B5IzxLi",
+          "text": "un mexicano"
+        },
+        {
+          "id": "0Rf62yNr",
+          "text": "un japonés"
+        }
+      ],
+      "answerHash": "e138cb4ff4efadb24252a5a298316b56aeb523ad3e3d91f19e1c91f4dac6257e",
+      "song": {
+        "title": "Bomba en Navidad",
+        "artist": "Richie Ray & Bobby Cruz"
+      }
+    },
+    {
+      "id": "d8ba5fa1-5348-4e47-a004-7ccf3bf752d5",
+      "type": "persona",
+      "text": "Al irse pa' Puerto Rico, ¿a quién manda a decir que no vuelve más?",
+      "options": [
+        {
+          "id": "eEzrBpBH",
+          "text": "Richie Ray"
+        },
+        {
+          "id": "PViHRUGn",
+          "text": "Tito Puente"
+        },
+        {
+          "id": "8znNTrSJ",
+          "text": "Willie Colón"
+        },
+        {
+          "id": "9ZSoJ8uO",
+          "text": "Héctor Lavoe"
+        }
+      ],
+      "answerHash": "9804202b9661b96574afe18a837ba18dfd39fe6f45cf0b4d4b95d8db8203e902",
+      "song": {
+        "title": "Bomba en Navidad",
+        "artist": "Richie Ray & Bobby Cruz"
+      }
+    },
+    {
+      "id": "066be49b-0205-48ee-8594-ce315d164770",
+      "type": "persona",
+      "text": "«Estamos en Navidad», ¿a quién se escucha?",
+      "options": [
+        {
+          "id": "w0n3kIS1",
+          "text": "Papá Noel"
+        },
+        {
+          "id": "8CKoSKbE",
+          "text": "el pastorcito"
+        },
+        {
+          "id": "ZMI1564i",
+          "text": "el Tamborilero"
+        },
+        {
+          "id": "TurgNVw1",
+          "text": "el Niño Dios"
+        }
+      ],
+      "answerHash": "b261a0e4cb35555a525dcee0007803b59f15a763ef800d721ee83d3a4b6ca42f",
+      "song": {
+        "title": "Navidad (Salsa)",
+        "artist": "Guayacán Orquesta"
+      }
+    },
+    {
+      "id": "0b3c4371-d53a-449e-a1eb-adb3dea32d96",
+      "type": "objeto",
+      "text": "Además de la natilla, ¿qué vamos a preparar?",
+      "options": [
+        {
+          "id": "nyUSRQsk",
+          "text": "las hojaldras"
+        },
+        {
+          "id": "IXijwV37",
+          "text": "los buñuelos"
+        },
+        {
+          "id": "XuHthBh6",
+          "text": "la lechona"
+        },
+        {
+          "id": "LP8nxLm5",
+          "text": "los tamales"
+        }
+      ],
+      "answerHash": "0787813181f8f43590fc7d61b43ff58348f67da4ebeecd9622b30f15bac79717",
+      "song": {
+        "title": "Navidad (Salsa)",
+        "artist": "Guayacán Orquesta"
+      }
+    },
+    {
+      "id": "4044e2b3-14d5-4961-a47a-e44688d899ad",
+      "type": "objeto",
+      "text": "Como no es «un hombre de plata», ¿qué compra el cantante para beber a la lata?",
+      "options": [
+        {
+          "id": "nXLks6HH",
+          "text": "cerveza"
+        },
+        {
+          "id": "EHtFNRJK",
+          "text": "ron"
+        },
+        {
+          "id": "g2O0HTWi",
+          "text": "whisky"
+        },
+        {
+          "id": "r4ZwYyvi",
+          "text": "aguardiente"
+        }
+      ],
+      "answerHash": "c014e7520db21d761f83da1fe5050312571079357253e556a9b0a5e7047d2554",
+      "song": {
+        "title": "Navidad (Salsa)",
+        "artist": "Guayacán Orquesta"
+      }
+    },
+    {
+      "id": "e1397776-79f8-4052-9993-0953e54ca1ec",
+      "type": "objeto",
+      "text": "«Saquen la botella» y ¿qué piden montar?",
+      "options": [
+        {
+          "id": "OrN0UjVp",
+          "text": "la lechona"
+        },
+        {
+          "id": "YA1NuXmw",
+          "text": "el ajiaco"
+        },
+        {
+          "id": "c4bYKBXW",
+          "text": "el sanconcho"
+        },
+        {
+          "id": "0UbtZQER",
+          "text": "el tamal"
+        }
+      ],
+      "answerHash": "a1f4d747f242ba3908866305dff6ad7c1fe532d67daf44606178ef484f45b693",
+      "song": {
+        "title": "Navidad (Salsa)",
+        "artist": "Guayacán Orquesta"
+      }
+    },
+    {
+      "id": "6fe09744-3c59-4d06-ad89-6429aa08f1e3",
+      "type": "objeto",
+      "text": "Entre pitos y… ¿qué más se recibe el año nuevo?",
+      "options": [
+        {
+          "id": "CgAtBSrg",
+          "text": "maracas"
+        },
+        {
+          "id": "oMzLRCQa",
+          "text": "matracas"
+        },
+        {
+          "id": "Gvu0eMZm",
+          "text": "serpentinas"
+        },
+        {
+          "id": "d4D4KqeU",
+          "text": "cohetes"
+        }
+      ],
+      "answerHash": "bdbef0d7d7aa3ad1f307db6160ecb02637cb03d0e566560025e80dc119b7ec14",
+      "song": {
+        "title": "Año Nuevo",
+        "artist": "Billo's Caracas Boys, Cheo Garcia"
+      }
+    },
+    {
+      "id": "cedb0bfd-9663-46c5-9ff8-36b42380c92b",
+      "type": "objeto",
+      "text": "¿Qué nos avisa que ha llegado un año más?",
+      "options": [
+        {
+          "id": "WdBQzw7u",
+          "text": "El gallo"
+        },
+        {
+          "id": "vtNJLj2F",
+          "text": "La radio"
+        },
+        {
+          "id": "LDhkLlNn",
+          "text": "La campana"
+        },
+        {
+          "id": "kbWoI2YJ",
+          "text": "El reloj"
+        }
+      ],
+      "answerHash": "a2ffb31cc5f91e27625d3c52d451d1cc7c82994210f4b04bab3a357d7b7c2af8",
+      "song": {
+        "title": "Año Nuevo",
+        "artist": "Billo's Caracas Boys, Cheo Garcia"
+      }
+    },
+    {
+      "id": "d2ad4d27-d583-4415-9047-bdd4d7d9b85b",
+      "type": "completar",
+      "text": "Completa la letra: «Año nuevo, vida ___ / más alegres los días serán»",
+      "options": [
+        {
+          "id": "KDjYIPMA",
+          "text": "plena"
+        },
+        {
+          "id": "1ZtR8zkB",
+          "text": "nueva"
+        },
+        {
+          "id": "HHHgLbuW",
+          "text": "eterna"
+        },
+        {
+          "id": "GEj9zkQz",
+          "text": "buena"
+        }
+      ],
+      "answerHash": "9c782c360cdc1601672c0ac85ec4176ab259898872b1d2cf5e935a6bfcaa0843",
+      "song": {
+        "title": "Año Nuevo",
+        "artist": "Billo's Caracas Boys, Cheo Garcia"
+      }
+    },
+    {
+      "id": "1ae339b3-0bce-4fed-a2db-72be708e2ffc",
+      "type": "objeto",
+      "text": "¿Qué se darán las mujeres y los hombres al llegar el año nuevo?",
+      "options": [
+        {
+          "id": "Lp6TtCE8",
+          "text": "Un abrazo"
+        },
+        {
+          "id": "pAALWPaI",
+          "text": "Un besito"
+        },
+        {
+          "id": "bGHUNUyF",
+          "text": "Un regalo"
+        },
+        {
+          "id": "l5L8LEln",
+          "text": "Un brindis"
+        }
+      ],
+      "answerHash": "44c87482fbe3adeaf2630fb01aa0200264df604ff9c4b22231c40039a9f92420",
+      "song": {
+        "title": "Año Nuevo",
+        "artist": "Billo's Caracas Boys, Cheo Garcia"
+      }
+    },
+    {
+      "id": "a33246cd-5c2b-4df9-bbbf-4c2ca9343b6e",
+      "type": "completar",
+      "text": "Completa la letra: «Año nuevo, vida nueva / con salud y con ___»",
+      "options": [
+        {
+          "id": "LSo5uxK8",
+          "text": "amor"
+        },
+        {
+          "id": "9UdiSjB2",
+          "text": "prosperidad"
+        },
+        {
+          "id": "7FsODBxa",
+          "text": "bienestar"
+        },
+        {
+          "id": "Pc6W0O71",
+          "text": "dinero"
+        }
+      ],
+      "answerHash": "fcba64e8c160613c2ab920b49c38ea5d4c82b88ed8ec09d18309c7483354afa1",
+      "song": {
+        "title": "Año Nuevo",
+        "artist": "Billo's Caracas Boys, Cheo Garcia"
+      }
+    },
+    {
+      "id": "a7a8fabb-aa21-4911-9000-22e8f97ef70c",
+      "type": "objeto",
+      "text": "¿De qué color se vistieron los arbolitos para el niño Dios?",
+      "options": [
+        {
+          "id": "wdB3wQmD",
+          "text": "Dorados"
+        },
+        {
+          "id": "icwnPEO7",
+          "text": "Blancos"
+        },
+        {
+          "id": "WOEP9bhi",
+          "text": "Rojos"
+        },
+        {
+          "id": "KH0fBu9D",
+          "text": "Verdes"
+        }
+      ],
+      "answerHash": "09e6e76ac5d7481412c9a6a23734bebb8b3e4fa61d08c0309a2e6f41402b47ab",
+      "song": {
+        "title": "Bendito Diciembre",
+        "artist": "Los Betos"
+      }
+    },
+    {
+      "id": "1c3598a0-8365-4de3-9abd-bc5cd84fe309",
+      "type": "persona",
+      "text": "De la pirotecnia en la ciudad, ¿quién vino al pueblo a pasar pascua?",
+      "options": [
+        {
+          "id": "vuA8Nnh7",
+          "text": "el ingeniero"
+        },
+        {
+          "id": "LlBnzbWO",
+          "text": "el emigrante"
+        },
+        {
+          "id": "nsasGM0e",
+          "text": "el universitario"
+        },
+        {
+          "id": "V8kpzKvM",
+          "text": "el soldado"
+        }
+      ],
+      "answerHash": "aee7f2fba353d49082447fef394786aca2d3fe5fd949b322d8700a0df781b1bb",
+      "song": {
+        "title": "Bendito Diciembre",
+        "artist": "Los Betos"
+      }
+    },
+    {
+      "id": "ddc910ef-ed79-493a-ae7e-f448cbd43dd3",
+      "type": "objeto",
+      "text": "Si le dan pasteles, ¿qué no quiere el cantante que le den?",
+      "options": [
+        {
+          "id": "5tQZ9Gmb",
+          "text": "servilleta"
+        },
+        {
+          "id": "HmdRfywE",
+          "text": "plato"
+        },
+        {
+          "id": "a46eMCN8",
+          "text": "cuchara"
+        },
+        {
+          "id": "f5PqWjX6",
+          "text": "tenedor"
+        }
+      ],
+      "answerHash": "e65ff87cc5be0991ffab861b9fc0511d773788fbd7fb0a8e8e5d3a56874cbe45",
+      "song": {
+        "title": "Aguinaldo Navideño",
+        "artist": "Bobby Cruz, Ricardo Ray"
+      }
+    },
+    {
+      "id": "47161192-6c39-4860-9934-4385c88ea89a",
+      "type": "persona",
+      "text": "¿A qué amigo invitará también el cantante a la fiesta?",
+      "options": [
+        {
+          "id": "VBwDfU0L",
+          "text": "Odilio González"
+        },
+        {
+          "id": "JvQHVIUw",
+          "text": "Chuíto el de Bayamón"
+        },
+        {
+          "id": "7D7EeWpc",
+          "text": "Yomo Toro"
+        },
+        {
+          "id": "GFxuUIBI",
+          "text": "Ramito"
+        }
+      ],
+      "answerHash": "3c0a0a0d7794bbf20046e9ecd0a1763f4168e8973e3cc4669038f6c9d15f14bd",
+      "song": {
+        "title": "Esta Navidad (feat. Héctor Lavoe) [Remastered 2025]",
+        "artist": "Willie Colón"
+      }
+    },
+    {
+      "id": "a08ac9ef-ecc0-4cd5-9ecc-0b727f764477",
+      "type": "objeto",
+      "text": "Además del turroncito, ¿qué te va a comprar el cantante para las navidades?",
+      "options": [
+        {
+          "id": "jhtUXOwS",
+          "text": "La guineíta"
+        },
+        {
+          "id": "UElHTi7l",
+          "text": "La palomita"
+        },
+        {
+          "id": "ceuZt6LS",
+          "text": "La gallinita"
+        },
+        {
+          "id": "3G11bsKM",
+          "text": "La pavita"
+        }
+      ],
+      "answerHash": "5ca816dbe4eee8321cf6049def049921792f2781cfb04977fa7f40003ed5c3ec",
+      "song": {
+        "title": "Llegarón Las Navidades",
+        "artist": "La Sonora Matancera"
+      }
+    },
+    {
+      "id": "6072452a-9d79-4ee0-9793-79d25c5bb2b5",
+      "type": "otro",
+      "text": "¿Cuándo se acuerda el cantante de la Navidad?",
+      "options": [
+        {
+          "id": "bFvcYfsg",
+          "text": "Cuando suena la campana"
+        },
+        {
+          "id": "lL5qizZz",
+          "text": "Cuando llega el verano"
+        },
+        {
+          "id": "xLKKc2bF",
+          "text": "Cuando llega el invierno"
+        },
+        {
+          "id": "2rXSlH5O",
+          "text": "Cuando cae la noche"
+        }
+      ],
+      "answerHash": "5d860567994b13f98a71e15380eb3cc78cdf1053251fee98b75a99f27dcaffde",
+      "song": {
+        "title": "Cuando Llegue La Navidad",
+        "artist": "La Sonora Matancera"
+      }
+    },
+    {
+      "id": "204c8094-86b1-4c2a-bab8-ae953e6254a9",
+      "type": "objeto",
+      "text": "Además de lechón, ¿qué más hay para comer?",
+      "options": [
+        {
+          "id": "vGwZQq9I",
+          "text": "Avellanas y turrón"
+        },
+        {
+          "id": "QqkPugcO",
+          "text": "Buñuelos y natilla"
+        },
+        {
+          "id": "MPvqy2LG",
+          "text": "Uvas y sidra"
+        },
+        {
+          "id": "VQNH8lII",
+          "text": "Yuca y tostones"
+        }
+      ],
+      "answerHash": "72c34732b4b2605b0b630e077b60ecbfd382830da5789b54816a95fb88905da9",
+      "song": {
+        "title": "Noche Buena",
+        "artist": "La Sonora Matancera"
+      }
+    },
+    {
+      "id": "0f235e39-1a96-455d-8609-145b80a2d807",
+      "type": "otro",
+      "text": "¿Por qué hay que sacar el ciruelón?",
+      "options": [
+        {
+          "id": "FtKzfkAy",
+          "text": "huele muy mal"
+        },
+        {
+          "id": "YMcnaT7m",
+          "text": "ya está maduro"
+        },
+        {
+          "id": "qp7HyJra",
+          "text": "su plazo está vencido"
+        },
+        {
+          "id": "X76TMvko",
+          "text": "es muy viejo"
+        }
+      ],
+      "answerHash": "830c446c034390368e1b59c6ed50eb112ae48f367c6c56f88759f9472c2c784b",
+      "song": {
+        "title": "Noche Buena",
+        "artist": "La Sonora Matancera"
+      }
+    },
+    {
+      "id": "328cac4b-85c3-449c-a78b-2b35f007d3c6",
+      "type": "otro",
+      "text": "Tras analizar el pasado de su vida, ¿a qué conclusión llegó el cantante?",
+      "options": [
+        {
+          "id": "L7aLGLeT",
+          "text": "un hombre de bien"
+        },
+        {
+          "id": "1Z9NcwKj",
+          "text": "un pecador arrepentido"
+        },
+        {
+          "id": "TNQUGGuB",
+          "text": "un hombre de suerte"
+        },
+        {
+          "id": "BaQyhOHJ",
+          "text": "un buen bailador"
+        }
+      ],
+      "answerHash": "e6191186ba9961ea74d32d99af4191abc9b7d896ed5153c5b1fa62ee7c217d9e",
+      "song": {
+        "title": "Los Reyes Magos",
+        "artist": "La Sonora Matancera"
+      }
+    },
+    {
+      "id": "50dd176b-59d7-4879-9661-fec73a9ec9d5",
+      "type": "lugar",
+      "text": "¿Dónde pondrán los reyes los juguetitos?",
+      "options": [
+        {
+          "id": "ORaNH7yu",
+          "text": "sus zapatitos"
+        },
+        {
+          "id": "KTJJ9i9N",
+          "text": "el arbolito"
+        },
+        {
+          "id": "NvGEztdg",
+          "text": "sus camitas"
+        },
+        {
+          "id": "W0N8HkhP",
+          "text": "sus medias"
+        }
+      ],
+      "answerHash": "4e69e324e0cab66154584c5b57a9df107faf90dc6d69dac3202df425bf3562d7",
+      "song": {
+        "title": "Felíz Navidad",
+        "artist": "La Sonora Matancera"
+      }
+    },
+    {
+      "id": "5dec7ea1-c4a8-4ce5-8477-9391b40c99ee",
+      "type": "persona",
+      "text": "¿A quién le pide la orquesta que todos pasemos feliz año nuevo?",
+      "options": [
+        {
+          "id": "FhDcm1LP",
+          "text": "a San Nicolás"
+        },
+        {
+          "id": "D33VYveG",
+          "text": "al Dios del cielo"
+        },
+        {
+          "id": "RWC1p0PC",
+          "text": "al Niño Jesús"
+        },
+        {
+          "id": "0uLKCY9Z",
+          "text": "a la Virgen María"
+        }
+      ],
+      "answerHash": "b5b3b9997ac27596f547026cda71588c240a3463f369b4a4959eb2e3c2b00f3f",
+      "song": {
+        "title": "Aguinaldo con Billo",
+        "artist": "Billo's Caracas Boys"
+      }
+    },
+    {
+      "id": "1c6f9250-9e9a-4d8a-afb5-2b009a9a6c3f",
+      "type": "lugar",
+      "text": "El cantante viene del olivo… ¿hacia dónde va?",
+      "options": [
+        {
+          "id": "svcPakAS",
+          "text": "cafetal"
+        },
+        {
+          "id": "FZslXLb3",
+          "text": "olivar"
+        },
+        {
+          "id": "fnln8ZQA",
+          "text": "naranjal"
+        },
+        {
+          "id": "dOahXT0D",
+          "text": "platanal"
+        }
+      ],
+      "answerHash": "df1b756394070ab88e790be0e95ac630e0f6a70d004eb17984cc6052537a28b7",
+      "song": {
+        "title": "Cantares de Navidad",
+        "artist": "Billo's Caracas Boys"
+      }
+    },
+    {
+      "id": "5f217d2a-e997-432f-b36e-112b71a05e89",
+      "type": "persona",
+      "text": "¿Quién, bendito, estará con nosotros según la canción?",
+      "options": [
+        {
+          "id": "bRFZ8cpq",
+          "text": "San José"
+        },
+        {
+          "id": "Qj0qQKQY",
+          "text": "el niño Jesús"
+        },
+        {
+          "id": "HrQflj7G",
+          "text": "el arcángel Gabriel"
+        },
+        {
+          "id": "WCX3Q91p",
+          "text": "San Nicolás"
+        }
+      ],
+      "answerHash": "8abb8c7690d631785f193595e384ff3230163bc42ebc2708f2a3df832eea599e",
+      "song": {
+        "title": "Cantemos con Alegría",
+        "artist": "Billo's Caracas Boys"
+      }
+    },
+    {
+      "id": "f5af1685-cecf-4f8c-afda-66b9dd09a0d2",
+      "type": "persona",
+      "text": "Mientras el cantante esté lejos, ¿a quién le pide a la Virgencita que le cuide?",
+      "options": [
+        {
+          "id": "Hn5boaJh",
+          "text": "mamá"
+        },
+        {
+          "id": "fcXoPAHt",
+          "text": "mi novia"
+        },
+        {
+          "id": "FpVVWRbW",
+          "text": "mis hijos"
+        },
+        {
+          "id": "fOL7dwMc",
+          "text": "papá"
+        }
+      ],
+      "answerHash": "6e279056739fcf6a017813f4c1322a5cab5736fbe18f38a7ddd93dfa0dca305d",
+      "song": {
+        "title": "Cantemos con Alegría",
+        "artist": "Billo's Caracas Boys"
+      }
+    },
+    {
+      "id": "a58a33f2-ce95-4c52-9bb1-1a70a6914c23",
+      "type": "lugar",
+      "text": "¿A dónde lleva el cantante su carrito para ponerlo brillosito?",
+      "options": [
+        {
+          "id": "kxW44REP",
+          "text": "al car wash"
+        },
+        {
+          "id": "2D0UuhRE",
+          "text": "al taller"
+        },
+        {
+          "id": "ZCyJODzk",
+          "text": "a la bomba"
+        },
+        {
+          "id": "J0hcEJIU",
+          "text": "al garaje"
+        }
+      ],
+      "answerHash": "8537ee0e7acc0c0f6aaaf0a35fdc5d810b628d31cc194fd2ae054794d0dcaa17",
+      "song": {
+        "title": "Fin de Semana (Version Navideña)",
+        "artist": "Los Hermanos Rosario"
+      }
+    },
+    {
+      "id": "f34d4e86-3907-4554-970b-48e46f07fd70",
+      "type": "otro",
+      "text": "¿A qué hora pasa a buscar a su morenita?",
+      "options": [
+        {
+          "id": "uwJmWbqk",
+          "text": "9:00"
+        },
+        {
+          "id": "ZPS3tHVY",
+          "text": "7:00"
+        },
+        {
+          "id": "EpeFghhY",
+          "text": "8:00"
+        },
+        {
+          "id": "0Rt2tAkT",
+          "text": "10:00"
+        }
+      ],
+      "answerHash": "58a0d309009dee95f9883e3e146aa8cb6f4e9cd9fdd27e4a60e0adb4769c80d4",
+      "song": {
+        "title": "Fin de Semana (Version Navideña)",
+        "artist": "Los Hermanos Rosario"
+      }
+    },
+    {
+      "id": "eb35b8d3-5112-4fc8-ae69-dd648918b372",
+      "type": "otro",
+      "text": "¿En qué dos fiestas se la pasa tomando el cantante?",
+      "options": [
+        {
+          "id": "s6orYxXr",
+          "text": "Semana Santa y carnaval"
+        },
+        {
+          "id": "JCR4DLAa",
+          "text": "Año Nuevo y Reyes"
+        },
+        {
+          "id": "vo7dfsZs",
+          "text": "Navidad y carnaval"
+        },
+        {
+          "id": "paJNpT50",
+          "text": "Navidad y San Juan"
+        }
+      ],
+      "answerHash": "274a1a5e4e108c830434bb33a151382275572704d9b276852b290c12574ad311",
+      "song": {
+        "title": "Ron Pa' Todo el Mundo",
+        "artist": "Dolcey Gutierrez"
+      }
+    },
+    {
+      "id": "baca973c-4ecd-4593-ae34-f3a26bbd4cd9",
+      "type": "persona",
+      "text": "¿Con quiénes fue el cantante a la fiesta a la que lo invitaron?",
+      "options": [
+        {
+          "id": "HSS9AT3D",
+          "text": "mi esposa y mis hijos"
+        },
+        {
+          "id": "0Jy0U58A",
+          "text": "mi novia y mi suegra"
+        },
+        {
+          "id": "RTmjCJpD",
+          "text": "mi mamá y mi tía"
+        },
+        {
+          "id": "2C50s2wk",
+          "text": "mis primos y mi hermano"
+        }
+      ],
+      "answerHash": "725dee8e0b54107dd7616d9a16c95ab0b1487896f420acab3ef28cb3a073873a",
+      "song": {
+        "title": "Ron Pa' Todo el Mundo",
+        "artist": "Dolcey Gutierrez"
+      }
+    },
+    {
+      "id": "0b42d3ce-b223-4799-8e93-d65d233c885c",
+      "type": "objeto",
+      "text": "¿Qué compró el cantante para que tomara «la vieja»?",
+      "options": [
+        {
+          "id": "kO8hGr3G",
+          "text": "una botella de anís"
+        },
+        {
+          "id": "8QlcuSgF",
+          "text": "un litro de aguardiente"
+        },
+        {
+          "id": "6YCyC8v3",
+          "text": "una botella e' vino"
+        },
+        {
+          "id": "ZescRb7X",
+          "text": "una caja de cerveza"
+        }
+      ],
+      "answerHash": "382db1082c6edfa5912f241491edf3582f41aa88e851680e615cfa28ba5af166",
+      "song": {
+        "title": "Ron Pa' Todo el Mundo",
+        "artist": "Dolcey Gutierrez"
+      }
+    },
+    {
+      "id": "172eadcf-be76-495d-8893-093adb939ece",
+      "type": "persona",
+      "text": "Al final de la canción, ¿a quiénes va a repartir ron?",
+      "options": [
+        {
+          "id": "OlmszBjA",
+          "text": "mis tíos"
+        },
+        {
+          "id": "MvhAF3QF",
+          "text": "mis compadres"
+        },
+        {
+          "id": "mzyW7C6M",
+          "text": "mis vecinos"
+        },
+        {
+          "id": "QFNDW9sI",
+          "text": "mis primos"
+        }
+      ],
+      "answerHash": "19310285599b434f6fd42062dd9d500b5a3b239fa0e7c60f80c8eb478f964ca9",
+      "song": {
+        "title": "Ron Pa' Todo el Mundo",
+        "artist": "Dolcey Gutierrez"
+      }
+    },
+    {
+      "id": "216987b9-7ef0-464a-97bd-89b5b1e24e0a",
+      "type": "objeto",
+      "text": "Cuando llega a la parranda, ¿qué lleva el cantante en la mano?",
+      "options": [
+        {
+          "id": "beA8KqPs",
+          "text": "la guacharaca"
+        },
+        {
+          "id": "1z2vUSwT",
+          "text": "la botella"
+        },
+        {
+          "id": "X3TuzKiz",
+          "text": "el sombrero"
+        },
+        {
+          "id": "7Q5ZlUZA",
+          "text": "el pañuelo"
+        }
+      ],
+      "answerHash": "7b88d6d9d87d730a7265c41f8a167da4d53f2de68d7ce2ce84ee711da6fcd76e",
+      "song": {
+        "title": "Ron Pa' Todo el Mundo (Versión Especial Con Diomedes Diaz)",
+        "artist": "Diomedes Díaz, Joe Arroyo"
+      }
+    },
+    {
+      "id": "f1ab65e4-f544-4829-be53-dbd9a0980baa",
+      "type": "otro",
+      "text": "¿Qué hace el cantante con todo el que se le cruce en la parranda?",
+      "options": [
+        {
+          "id": "bzWfcg7F",
+          "text": "repartir trago"
+        },
+        {
+          "id": "zLBXPodm",
+          "text": "darle un abrazo"
+        },
+        {
+          "id": "nYft8F5E",
+          "text": "cantarle un verso"
+        },
+        {
+          "id": "pcJQFTHM",
+          "text": "sacarlo a bailar"
+        }
+      ],
+      "answerHash": "adba41753306c0a59c88815f75ca761ee5869d4e923d5bee79aee77cec9376f2",
+      "song": {
+        "title": "Ron Pa' Todo el Mundo (Versión Especial Con Diomedes Diaz)",
+        "artist": "Diomedes Díaz, Joe Arroyo"
+      }
+    },
+    {
+      "id": "1f64ec73-4566-4788-96f7-76282000b99b",
+      "type": "persona",
+      "text": "En esa fiesta bonita, ¿a quién piden que le den vino?",
+      "options": [
+        {
+          "id": "jyFrZaR4",
+          "text": "la señora"
+        },
+        {
+          "id": "xGHDDuqx",
+          "text": "la comadre"
+        },
+        {
+          "id": "XEZbTq23",
+          "text": "la vecina"
+        },
+        {
+          "id": "i3O9cG40",
+          "text": "la abuela"
+        }
+      ],
+      "answerHash": "ce169d22f699d2d8cbe300df4b63e373938b0af7db3961f3e9b97c14971a6586",
+      "song": {
+        "title": "Ron Pa' Todo el Mundo (Versión Especial Con Diomedes Diaz)",
+        "artist": "Diomedes Díaz, Joe Arroyo"
+      }
+    },
+    {
+      "id": "e5f0aaf8-bb36-4f4d-93cd-2018b6b2125f",
+      "type": "completar",
+      "text": "Completa la letra: «Con la botella en la mano / me la paso ___»",
+      "options": [
+        {
+          "id": "JFwXfKYP",
+          "text": "cantando"
+        },
+        {
+          "id": "5SztYWLp",
+          "text": "vacilando"
+        },
+        {
+          "id": "8yoye7LV",
+          "text": "parrandeando"
+        },
+        {
+          "id": "KSigO7bP",
+          "text": "brindando"
+        }
+      ],
+      "answerHash": "e3c5f4865e0759403f68a9f39a6aae6f9a1930641245fc77892bbced24fdc661",
+      "song": {
+        "title": "Ron Pa' Todo el Mundo (Versión Especial Con Diomedes Diaz)",
+        "artist": "Diomedes Díaz, Joe Arroyo"
+      }
+    },
+    {
+      "id": "4189a2c9-4ce5-4920-ba1c-ffbadddaee7a",
+      "type": "lugar",
+      "text": "¿Dónde dice el cantante «qué linda es la navidad»?",
+      "options": [
+        {
+          "id": "N9lIDyas",
+          "text": "mi tierra sabanera"
+        },
+        {
+          "id": "1kDQIBcp",
+          "text": "mi lindo pueblito"
+        },
+        {
+          "id": "wZPXEBIr",
+          "text": "mi viejo barrio"
+        },
+        {
+          "id": "I214LD06",
+          "text": "mi querida islita"
+        }
+      ],
+      "answerHash": "2bc17b30842c87c62ccc6ec84e193f35bc87088eb17f3a572ab323f3c003f28b",
+      "song": {
+        "title": "Seis Chorreao",
+        "artist": "Ricardo Ray, Bobby Cruz"
+      }
+    },
+    {
+      "id": "ab0c1056-88ed-42b2-b3b5-3e54e3cc0e8f",
+      "type": "objeto",
+      "text": "¿Qué ron toma el cantante con su compadre?",
+      "options": [
+        {
+          "id": "qnS6i263",
+          "text": "ron cañita"
+        },
+        {
+          "id": "htIySgAp",
+          "text": "ron añejo"
+        },
+        {
+          "id": "sAJVZKY6",
+          "text": "ron con pasas"
+        },
+        {
+          "id": "FyrJymf9",
+          "text": "ron blanco"
+        }
+      ],
+      "answerHash": "e60314873eabbcddd2f31b62e17000b90c8e115d28e0ead34a0c8778f0128860",
+      "song": {
+        "title": "Seis Chorreao",
+        "artist": "Ricardo Ray, Bobby Cruz"
+      }
+    },
+    {
+      "id": "f2281596-8e11-409e-b655-b97a46dc47ce",
+      "type": "lugar",
+      "text": "¿A dónde le provoca volver al cantante, «de aquellos sabanales donde te conocí»?",
+      "options": [
+        {
+          "id": "mtIDp8zJ",
+          "text": "los platanales"
+        },
+        {
+          "id": "lrnL1ZyD",
+          "text": "los guayabales"
+        },
+        {
+          "id": "uhM0kNsh",
+          "text": "los naranjales"
+        },
+        {
+          "id": "MNNZflSo",
+          "text": "los cafetales"
+        }
+      ],
+      "answerHash": "292c2facb7a4a6ee8bf3f425538ff5e5c821fa3820832568387dc2ab9fb637e4",
+      "song": {
+        "title": "Los Sabanales",
+        "artist": "Los Corraleros de Majagual, Calixto Ochoa"
+      }
+    },
+    {
+      "id": "11d7825d-30b2-4ee4-996e-741e55e0283f",
+      "type": "lugar",
+      "text": "¿Dónde tienen sus padres a la mujer que extraña el cantante?",
+      "options": [
+        {
+          "id": "NovexFcd",
+          "text": "la sierra"
+        },
+        {
+          "id": "wxM4iuSE",
+          "text": "la frontera"
+        },
+        {
+          "id": "0PE99ar4",
+          "text": "la costa"
+        },
+        {
+          "id": "gCiBzriE",
+          "text": "la capital"
+        }
+      ],
+      "answerHash": "a88bdcb69a0bffba307322f296ad1226e33fc6f9ea59c43b19ad7a9b81fe6e6d",
+      "song": {
+        "title": "Domingo 24",
+        "artist": "Lisandro Meza"
+      }
+    },
+    {
+      "id": "9cea2f74-e53d-4a0e-b7a6-0563b518f909",
+      "type": "persona",
+      "text": "En la noche bulliciosa del 24, ¿quiénes gritan mientras todos brindan?",
+      "options": [
+        {
+          "id": "Zjwj0s41",
+          "text": "los muchachos"
+        },
+        {
+          "id": "3fctyv42",
+          "text": "los vecinos"
+        },
+        {
+          "id": "daEcBSmM",
+          "text": "los abuelos"
+        },
+        {
+          "id": "2Balvbza",
+          "text": "los compadres"
+        }
+      ],
+      "answerHash": "1cf484a60e7001d32d5f5e1231724077f2f94120022c782e73d14e5cff928275",
+      "song": {
+        "title": "Domingo 24",
+        "artist": "Lisandro Meza"
+      }
+    },
+    {
+      "id": "ff0a029c-8e0e-4de7-8dea-b87c4308a295",
+      "type": "objeto",
+      "text": "Mientras los novios se desean felicidad, ¿qué brindan todos esa noche?",
+      "options": [
+        {
+          "id": "HGgJA5F4",
+          "text": "cervezas"
+        },
+        {
+          "id": "BVrf2wdp",
+          "text": "botellas"
+        },
+        {
+          "id": "zBwcUZUh",
+          "text": "tragos"
+        },
+        {
+          "id": "7wCjppo1",
+          "text": "copas"
+        }
+      ],
+      "answerHash": "b01fdc2bdbe04880cb35acbb403e7201fff2263255570a115bd801b184eb124f",
+      "song": {
+        "title": "Domingo 24",
+        "artist": "Lisandro Meza"
+      }
+    },
+    {
+      "id": "ac7df369-321f-4b15-bb70-f80caf66517e",
+      "type": "completar",
+      "text": "Completa la letra: «Domingo veinticuatro, fecha ___»",
+      "options": [
+        {
+          "id": "FMM3kP2N",
+          "text": "sagrada"
+        },
+        {
+          "id": "sQ279vxU",
+          "text": "bendecida"
+        },
+        {
+          "id": "E6jraezI",
+          "text": "inolvidable"
+        },
+        {
+          "id": "Pt33djvx",
+          "text": "esperada"
+        }
+      ],
+      "answerHash": "a3e792efe76f1afdab97c1f16fa2d5d946734b500c34b69ae4eb00d7f872e586",
+      "song": {
+        "title": "Domingo 24",
+        "artist": "Lisandro Meza"
+      }
+    }
+  ]
+}

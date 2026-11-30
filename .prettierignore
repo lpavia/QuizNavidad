@@ -1,0 +1,6 @@
+node_modules
+dist
+apps/admin/data
+apps/game/public/data
+docs
+*.html

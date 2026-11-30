@@ -1,0 +1,289 @@
+{
+  "format": "quiz-navidad",
+  "kind": "game",
+  "version": 1,
+  "exportedAt": "2026-11-29T19:33:23.681Z",
+  "salt": "32219f66e76ddf5ffe6b65ad5ec3106d",
+  "questions": [
+    {
+      "id": "4d59303b-6109-4af8-8fc2-3137c6241412",
+      "type": "lugar",
+      "text": "¿A qué pueblo se va la parranda en Nochebuena?",
+      "options": [
+        {
+          "id": "NO23YUBu",
+          "text": "Lorica"
+        },
+        {
+          "id": "PSQdjyWi",
+          "text": "Sabanalarga"
+        },
+        {
+          "id": "TCnN0E1N",
+          "text": "Mompox"
+        },
+        {
+          "id": "jA1kBXmL",
+          "text": "Ciénaga"
+        }
+      ],
+      "answerHash": "7fa2f0bd8c6425a1094160d13888fb8dfbb471f154f27778fd1b965a9f67b39d",
+      "song": {
+        "title": "Parranda de Ejemplo",
+        "artist": "Orquesta Demo"
+      }
+    },
+    {
+      "id": "41d07586-2562-4bc6-8bc4-0f3eb6bcef6f",
+      "type": "objeto",
+      "text": "¿Qué instrumento lleva el compadre a la fiesta?",
+      "options": [
+        {
+          "id": "EaLERtXi",
+          "text": "Tambora"
+        },
+        {
+          "id": "v1tB04PP",
+          "text": "Acordeón"
+        },
+        {
+          "id": "Gd6qXhDl",
+          "text": "Maracas"
+        },
+        {
+          "id": "yEmyJL3C",
+          "text": "Guacharaca"
+        }
+      ],
+      "answerHash": "f9e94bad317ac146a11644dfcaf391459a60dd8ce45b69ee89bda0e32ee6a35c",
+      "song": {
+        "title": "Parranda de Ejemplo",
+        "artist": "Orquesta Demo"
+      }
+    },
+    {
+      "id": "4a8eb123-6e1b-453e-9926-7e73ecd2e284",
+      "type": "persona",
+      "text": "¿A quién extraña el cantante en diciembre?",
+      "options": [
+        {
+          "id": "Olv97hCS",
+          "text": "Juanita"
+        },
+        {
+          "id": "GeoyQFIg",
+          "text": "Carmencita"
+        },
+        {
+          "id": "JBV6mrP6",
+          "text": "Rosita"
+        },
+        {
+          "id": "WSdod3MY",
+          "text": "Lupita"
+        }
+      ],
+      "answerHash": "6915aeac2489952990250703c9feabad3bb32059f59c89fc2cbed4492d597a19",
+      "song": {
+        "title": "Diciembre de Prueba",
+        "artist": "Conjunto Muestra"
+      }
+    },
+    {
+      "id": "de137999-1964-40f4-8bea-643f4592b906",
+      "type": "completar",
+      "text": "Completa la letra: «Llegó diciembre con su ___»",
+      "options": [
+        {
+          "id": "ilHuN4LH",
+          "text": "brisa"
+        },
+        {
+          "id": "Kkp0BHLC",
+          "text": "parranda"
+        },
+        {
+          "id": "9qTyf9GN",
+          "text": "alegría"
+        },
+        {
+          "id": "hvLDMbqk",
+          "text": "luz"
+        }
+      ],
+      "answerHash": "f060d23e986e2eb9a8366aa58a2e6a92bbb58ee8d7bc9d6f7d8224935d32bf22",
+      "song": {
+        "title": "Diciembre de Prueba",
+        "artist": "Conjunto Muestra"
+      }
+    },
+    {
+      "id": "23f1a29e-8cd1-43f6-995b-c531b3f4776f",
+      "type": "objeto",
+      "text": "¿Qué comida no puede faltar en la mesa según la canción?",
+      "options": [
+        {
+          "id": "NAkBVVw3",
+          "text": "Natilla"
+        },
+        {
+          "id": "48ww7oaw",
+          "text": "Pernil"
+        },
+        {
+          "id": "Dnm1zWrr",
+          "text": "Tamales"
+        },
+        {
+          "id": "aO12DEZu",
+          "text": "Hallacas"
+        }
+      ],
+      "answerHash": "c2e6610200a9cf44181a9736c9353fac1ff28807f11a6b73460eb9cb0f2e2b86",
+      "song": {
+        "title": "Buñuelo Ficticio",
+        "artist": "Los del Ejemplo"
+      }
+    },
+    {
+      "id": "d92667cc-c815-4115-b0a5-59b22cf80e9c",
+      "type": "lugar",
+      "text": "¿Dónde se reúne la familia a cantar?",
+      "options": [
+        {
+          "id": "0cUzpNUc",
+          "text": "En la sala"
+        },
+        {
+          "id": "TNNpnWLt",
+          "text": "En la terraza"
+        },
+        {
+          "id": "aNYJum1v",
+          "text": "En el patio"
+        },
+        {
+          "id": "bZz5uV5a",
+          "text": "En la cocina"
+        }
+      ],
+      "answerHash": "705d89bca985ccf2efaba265c696b746d52fc1ad13ecddafc0a7fcea1164c585",
+      "song": {
+        "title": "Buñuelo Ficticio",
+        "artist": "Los del Ejemplo"
+      }
+    },
+    {
+      "id": "6d996c93-da16-47b6-968a-490ad9576ca0",
+      "type": "objeto",
+      "text": "¿Qué se come a las doce para pedir deseos?",
+      "options": [
+        {
+          "id": "j9H4kKal",
+          "text": "Uvas"
+        },
+        {
+          "id": "pYCoaL0B",
+          "text": "Ciruelas"
+        },
+        {
+          "id": "pl5EkFkz",
+          "text": "Dátiles"
+        },
+        {
+          "id": "cY9XMeRN",
+          "text": "Lentejas"
+        }
+      ],
+      "answerHash": "32e4df79b316f1d4a0dfbaac3e86ea4cd6c34e395decf06dcba02ee72d67b0ea",
+      "song": {
+        "title": "Año Nuevo Simulado",
+        "artist": "Trío Prueba"
+      }
+    },
+    {
+      "id": "639452c4-ae30-425d-ad2e-fa72abc1be11",
+      "type": "persona",
+      "text": "¿Con quién baila el protagonista al llegar el año nuevo?",
+      "options": [
+        {
+          "id": "iLlfn48Q",
+          "text": "Su abuela"
+        },
+        {
+          "id": "EK3SB5EU",
+          "text": "Su tía"
+        },
+        {
+          "id": "FSWC67ki",
+          "text": "Su madrina"
+        },
+        {
+          "id": "U2XKFoBF",
+          "text": "Su vecina"
+        }
+      ],
+      "answerHash": "4dd9c5cc3112a5bc8ac6485f5269632784b5fea58ee8669324785f88b2ef4398",
+      "song": {
+        "title": "Año Nuevo Simulado",
+        "artist": "Trío Prueba"
+      }
+    },
+    {
+      "id": "da041593-1089-47ac-bc38-b9c84cb5a747",
+      "type": "completar",
+      "text": "Completa la letra: «Vamos todos con el ___»",
+      "options": [
+        {
+          "id": "3z8IxkEH",
+          "text": "pesebre"
+        },
+        {
+          "id": "TcJjFzsh",
+          "text": "villano"
+        },
+        {
+          "id": "Ep79YA70",
+          "text": "farol"
+        },
+        {
+          "id": "tKA3IKl2",
+          "text": "aguinaldo"
+        }
+      ],
+      "answerHash": "d21269ca2a0ab8e4681896d368f5945957c3af492f06e9bbf51fa08e1e1a4587",
+      "song": {
+        "title": "Aguinaldo de Muestra",
+        "artist": "Coro Demo"
+      }
+    },
+    {
+      "id": "58ebc98f-1b14-4466-8077-eb1fb2fcc53c",
+      "type": "lugar",
+      "text": "¿De qué isla viene el aguinaldo?",
+      "options": [
+        {
+          "id": "otDtU6NV",
+          "text": "Cuba"
+        },
+        {
+          "id": "4YjXjBi7",
+          "text": "Margarita"
+        },
+        {
+          "id": "Zq2NMkmB",
+          "text": "Aruba"
+        },
+        {
+          "id": "g9Huk0zm",
+          "text": "Borinquen"
+        }
+      ],
+      "answerHash": "606536f1c790343f06c47a55a3ca935fe3528f642d9d749667af4755d2621466",
+      "song": {
+        "title": "Aguinaldo de Muestra",
+        "artist": "Coro Demo"
+      }
+    }
+  ]
+}

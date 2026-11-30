@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+
+# Admin: base de datos local, respaldos y secretos (nunca al repositorio)
+apps/admin/data/
+apps/admin/.env
+.env

@@ -1,0 +1,37 @@
+{
+  "name": "quiz-navidad",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:admin": "npm run dev -w @quiz/admin",
+    "build:admin": "npm run build -w @quiz/admin",
+    "start:admin": "npm run start -w @quiz/admin",
+    "dev:game": "npm run dev -w @quiz/game",
+    "build:game": "npm run build -w @quiz/game",
+    "preview:game": "npm run preview -w @quiz/game",
+    "validate:game-data": "npm run validate-data -w @quiz/game",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint .",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.19.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2"
+  }
+}
